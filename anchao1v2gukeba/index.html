@@ -1,0 +1,816 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>暗潮1v2骨科_骨科双人暗潮擒拿术_骨科暗潮搭档训练</title>
+<meta name="description" content="暗潮1v2骨科，聚焦骨科双人擒拿术与对抗训练：招式拆解、教练点评、搭档进阶、安全要点与训练计划，助你练成暗潮1v2骨科实战解法。">
+<meta name="keywords" content="暗潮1v2骨科,骨科双人暗潮,暗潮擒拿术,骨科对抗训练">
+<meta name="author" content="暗潮1v2骨科">
+<meta property="og:title" content="暗潮1v2骨科_骨科双人暗潮擒拿术_骨科暗潮搭档训练">
+<meta property="og:description" content="暗潮1v2骨科实战体系：招式拆解、教练点评、搭档进阶与安全要点，完整呈现暗潮1v2骨科训练全流程。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f2a3d'/%3E%3Cpath d='M18 44c6-16 22-16 28 0' stroke='%234fd1c5' stroke-width='5' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='24' r='6' fill='%23f2b76a'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#0f1d26;
+  --deep:#0f2a3d;
+  --deep-2:#163a52;
+  --aqua:#1f8b8a;
+  --bone:#f4f7f9;
+  --steel:#8aa3b1;
+  --amber:#d98a2b;
+  --line:#d7e2e8;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(15,42,61,.10);
+  --shadow-hi:0 16px 40px rgba(15,42,61,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bone);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--aqua);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--deep);color:#fff;padding:10px 16px;z-index:99}
+.skip:focus{left:8px;top:8px}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(15,42,61,.96);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid rgba(255,255,255,.10);
+}
+.bar{display:flex;align-items:center;gap:18px;min-height:64px}
+.logo{display:flex;align-items:center;gap:10px;color:#fff;font-weight:700;font-size:1.12rem;letter-spacing:.5px;white-space:nowrap}
+.logo .mark{width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,#4fd1c5,#1f8b8a);display:grid;place-items:center;color:#0f2a3d;font-size:.72rem;font-weight:800}
+nav.main{margin-left:auto}
+nav.main ul{list-style:none;display:flex;gap:4px;margin:0;padding:0}
+nav.main a{color:#cfe2ea;padding:8px 12px;border-radius:8px;font-size:.94rem;display:block}
+nav.main a:hover,nav.main a:focus{background:rgba(79,209,197,.16);color:#fff;text-decoration:none}
+nav.main a.active{background:rgba(79,209,197,.22);color:#fff}
+.navtoggle{display:none;margin-left:auto;background:transparent;border:1px solid rgba(255,255,255,.3);color:#fff;border-radius:10px;padding:8px 12px;font-size:.92rem;cursor:pointer}
+.navtoggle:hover{background:rgba(255,255,255,.1)}
+@media (max-width:860px){
+  .navtoggle{display:block}
+  nav.main{position:absolute;left:0;right:0;top:64px;background:#0f2a3d;border-bottom:1px solid rgba(255,255,255,.12);display:none;margin:0}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;padding:10px 16px 16px;gap:2px}
+  nav.main a{padding:11px 12px}
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;color:#eaf4f7;
+  background:
+    radial-gradient(900px 420px at 82% 8%,rgba(79,209,197,.22),transparent 62%),
+    radial-gradient(700px 400px at 8% 92%,rgba(217,138,43,.20),transparent 60%),
+    linear-gradient(160deg,#0f2a3d 0%,#123349 55%,#0b2030 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:repeating-linear-gradient(115deg,rgba(255,255,255,.035) 0 2px,transparent 2px 16px);
+}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:36px;align-items:center;padding-top:64px;padding-bottom:64px}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.25;margin:0 0 16px;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:#5fe0d1}
+.hero p.lead{font-size:1.06rem;color:#c3d8e2;margin:0 0 26px;max-width:36em}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:26px}
+.btn{display:inline-block;padding:12px 22px;border-radius:11px;font-weight:600;font-size:.98rem;border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease}
+.btn.primary{background:linear-gradient(135deg,#4fd1c5,#1f8b8a);color:#06262a;box-shadow:0 10px 26px rgba(79,209,197,.28)}
+.btn.primary:hover{transform:translateY(-2px);box-shadow:0 14px 32px rgba(79,209,197,.36);text-decoration:none}
+.btn.ghost{background:rgba(255,255,255,.06);color:#eaf4f7;border-color:rgba(255,255,255,.28)}
+.btn.ghost:hover{background:rgba(255,255,255,.14);text-decoration:none;transform:translateY(-2px)}
+.hero .stats{display:flex;gap:26px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.hero .stats strong{display:block;font-size:1.45rem;color:#5fe0d1;line-height:1.2}
+.hero .stats span{font-size:.86rem;color:#9fbccb}
+.hero figure{margin:0;position:relative;border-radius:20px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.38);border:1px solid rgba(255,255,255,.14)}
+.hero figure img{aspect-ratio:4/3;object-fit:cover;width:100%;transition:transform .6s ease}
+.hero figure:hover img{transform:scale(1.04)}
+.hero figcaption{position:absolute;left:0;right:0;bottom:0;padding:14px 16px;font-size:.86rem;color:#dbeef4;background:linear-gradient(to top,rgba(8,22,32,.86),rgba(8,22,32,0))}
+@media (max-width:1024px){
+  .hero .wrap{grid-template-columns:1fr;gap:28px;padding-top:48px;padding-bottom:48px}
+  .hero figure{order:-1}
+}
+@media (max-width:640px){
+  .hero .stats{gap:16px}
+  .hero .stats strong{font-size:1.2rem}
+}
+
+/* section base */
+section{padding:64px 0}
+section:nth-child(even){background:#fff}
+.sec-head{max-width:760px;margin:0 0 34px}
+.sec-head h2{font-size:clamp(1.4rem,2.6vw,2rem);margin:0 0 10px;color:var(--deep);letter-spacing:.4px}
+.sec-head h2::after{content:"";display:block;width:52px;height:4px;border-radius:3px;background:linear-gradient(90deg,#1f8b8a,#d98a2b);margin-top:12px}
+.sec-head p{margin:0;color:#3d5a68}
+@media (max-width:640px){section{padding:46px 0}}
+
+/* grid cards */
+.grid{display:grid;gap:22px}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+@media (max-width:960px){.g3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:680px){.g3,.g2{grid-template-columns:1fr}}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;
+  box-shadow:var(--shadow);transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+  display:flex;flex-direction:column;gap:10px;
+}
+section:nth-child(even) .card{background:var(--bone)}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-hi);border-color:#b7d6d5}
+.card h3{margin:0;font-size:1.06rem;color:var(--deep)}
+.card p{margin:0;font-size:.95rem;color:#3f5a68}
+.tag{display:inline-block;font-size:.78rem;padding:3px 10px;border-radius:999px;background:rgba(31,139,138,.12);color:#176f6e;font-weight:600;letter-spacing:.3px;align-self:flex-start}
+.tag.amber{background:rgba(217,138,43,.14);color:#9a5f14}
+.card .meta{margin-top:auto;padding-top:12px;border-top:1px dashed var(--line);display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-size:.84rem;color:#5d7a89}
+.iconbtn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 12px;font-size:.82rem;
+  color:#33525f;cursor:pointer;display:inline-flex;align-items:center;gap:6px;transition:.18s ease;
+}
+.iconbtn:hover{border-color:#8fcfc9;background:#eafafa;color:#0f6f6c}
+.iconbtn.on{background:#1f8b8a;border-color:#1f8b8a;color:#fff}
+.iconbtn.saved{background:#d98a2b;border-color:#d98a2b;color:#fff}
+
+/* filter */
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 16px;font-size:.9rem;
+  color:#33525f;cursor:pointer;transition:.18s ease;font-weight:500;
+}
+.chip:hover{border-color:#8fcfc9;background:#eefafa}
+.chip[aria-pressed="true"]{background:var(--deep);border-color:var(--deep);color:#fff}
+.searchrow{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+.searchrow input{
+  flex:1 1 240px;min-width:200px;padding:11px 14px;border-radius:11px;border:1px solid var(--line);
+  font-size:.95rem;font-family:inherit;color:var(--ink);background:#fff;
+}
+.searchrow input:focus{border-color:#1f8b8a;outline:3px solid rgba(31,139,138,.18)}
+.searchrow button{padding:11px 20px;border-radius:11px;border:none;background:var(--deep);color:#fff;font-size:.95rem;cursor:pointer;font-family:inherit}
+.searchrow button:hover{background:#1a4763}
+.result-note{font-size:.88rem;color:#5d7a89;margin:0 0 16px;min-height:1.4em}
+.empty{padding:26px;text-align:center;border:1px dashed var(--line);border-radius:var(--radius);color:#5d7a89;background:#fff;display:none}
+.empty.show{display:block}
+
+/* two column feature */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:34px;align-items:start}
+@media (max-width:900px){.split{grid-template-columns:1fr;gap:24px}}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.split figure img{width:100%;aspect-ratio:16/11;object-fit:cover}
+.split figcaption{font-size:.84rem;color:#5d7a89;padding:10px 14px;background:#fff;border-top:1px solid var(--line)}
+.numlist{list-style:none;padding:0;margin:0;display:grid;gap:14px}
+.numlist li{display:flex;gap:14px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;box-shadow:var(--shadow)}
+section:nth-child(even) .numlist li{background:var(--bone)}
+.numlist .n{flex:0 0 34px;height:34px;border-radius:10px;background:linear-gradient(135deg,#1f8b8a,#4fd1c5);color:#fff;display:grid;place-items:center;font-weight:700;font-size:.9rem}
+.numlist h3{margin:0 0 4px;font-size:1rem;color:var(--deep)}
+.numlist p{margin:0;font-size:.93rem;color:#3f5a68}
+
+/* steps timeline */
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:0;counter-reset:step}
+.timeline li{position:relative;padding:0 0 26px 58px;counter-increment:step}
+.timeline li::before{
+  content:counter(step,decimal-leading-zero);position:absolute;left:0;top:0;width:42px;height:42px;border-radius:12px;
+  background:var(--deep);color:#5fe0d1;display:grid;place-items:center;font-weight:700;font-size:.86rem;letter-spacing:.5px;
+}
+.timeline li::after{content:"";position:absolute;left:20px;top:46px;bottom:2px;width:2px;background:linear-gradient(#2b6b7a,rgba(43,107,122,.05))}
+.timeline li:last-child::after{display:none}
+.timeline h3{margin:4px 0 6px;font-size:1.02rem;color:var(--deep)}
+.timeline p{margin:0;font-size:.94rem;color:#3f5a68}
+
+/* accordion */
+.faq{margin:0;padding:0;list-style:none;display:grid;gap:12px}
+.faq li{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
+section:nth-child(even) .faq li{background:var(--bone)}
+.faq button.q{
+  width:100%;text-align:left;background:transparent;border:none;padding:16px 18px;font-size:1rem;font-weight:600;
+  color:var(--deep);cursor:pointer;font-family:inherit;display:flex;justify-content:space-between;gap:14px;align-items:center;
+}
+.faq button.q:hover{background:rgba(31,139,138,.06)}
+.faq button.q .arrow{transition:transform .22s ease;color:#1f8b8a;flex:0 0 auto}
+.faq button.q[aria-expanded="true"] .arrow{transform:rotate(180deg)}
+.faq .a{padding:0 18px 18px;font-size:.94rem;color:#3f5a68;display:none}
+.faq .a.open{display:block}
+
+/* quotes/stats band */
+.band{background:linear-gradient(140deg,#123349,#0f2a3d 60%,#0b2030);color:#e6f2f6}
+.band .grid{gap:20px;grid-template-columns:repeat(4,1fr)}
+.band .cell{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:var(--radius);padding:22px}
+.band .cell strong{display:block;font-size:1.7rem;color:#5fe0d1;line-height:1.2}
+.band .cell span{font-size:.88rem;color:#a9c6d3}
+.band .cell p{margin:8px 0 0;font-size:.9rem;color:#bdd6e1}
+@media (max-width:860px){.band .grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:480px){.band .grid{grid-template-columns:1fr}}
+
+/* comment / interaction block */
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:22px}
+section:nth-child(even) .panel{background:var(--bone)}
+.panel h3{margin:0 0 8px;color:var(--deep);font-size:1.06rem}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.comments{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:12px}
+.comments li{border-left:3px solid #4fd1c5;padding:8px 0 8px 14px;font-size:.93rem;color:#3f5a68}
+.comments b{color:var(--deep)}
+.comment-more{display:none}
+.comment-more.show{display:grid;gap:12px}
+
+/* footer */
+footer.site{background:#0b2030;color:#a9c6d3;padding:52px 0 26px;font-size:.92rem}
+footer.site h4{color:#e6f2f6;font-size:1rem;margin:0 0 12px}
+footer.site .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:28px}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+footer.site a{color:#a9c6d3}
+footer.site a:hover{color:#5fe0d1}
+footer.site .bottom{margin-top:34px;padding-top:18px;border-top:1px solid rgba(255,255,255,.12);display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.85rem;color:#7d9bae}
+@media (max-width:860px){footer.site .cols{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){footer.site .cols{grid-template-columns:1fr}}
+
+/* toast + top button */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#0f2a3d;color:#eaf4f7;
+  padding:12px 20px;border-radius:12px;font-size:.9rem;box-shadow:0 14px 40px rgba(0,0,0,.28);
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:80;border-left:4px solid #4fd1c5;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.totop{
+  position:fixed;right:20px;bottom:22px;width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--deep);color:#5fe0d1;font-size:1.1rem;box-shadow:0 12px 30px rgba(15,42,61,.35);
+  opacity:0;pointer-events:none;transition:.25s ease;z-index:70;
+}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{background:#1a4763;transform:translateY(-3px)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="暗潮1v2骨科 首页">
+      <span class="mark" aria-hidden="true">暗潮</span>
+      <span>暗潮1v2骨科</span>
+    </a>
+    <button class="navtoggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">项目理念</a></li>
+        <li><a href="#moves">招式拆解</a></li>
+        <li><a href="#moves" class="active">招式库</a></li>
+        <li><a href="#plan">进阶计划</a></li>
+        <li><a href="#coach">教练点评</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div>
+        <h1 id="hero-title">暗潮1v2骨科：把双人与对抗的招式，练成<em>可复盘的技法</em></h1>
+        <p class="lead">暗潮1v2骨科是一套围绕“双人配合 + 一人对二人”场景打磨的技法与训练体系。我们把每一次卡位、换位、锁点与脱身拆成可标记的步骤，用慢速拆招、中速对练、限位实战三层递进，让骨科双人暗潮训练不再依赖感觉，而是能被记录、被纠正、被复用。</p>
+        <div class="cta">
+          <a class="btn primary" href="#moves">进入招式库</a>
+          <a class="btn ghost" href="#plan">查看八周进阶计划</a>
+        </div>
+        <ul class="stats">
+          <li><strong>36</strong><span>拆解招式条目</span></li>
+          <li><strong>8周</strong><span>标准进阶周期</span></li>
+          <li><strong>3层</strong><span>拆招·对练·限位</span></li>
+          <li><strong>0</strong><span>超限对抗设计</span></li>
+        </ul>
+      </div>
+      <figure>
+        <img src="https://picsum.photos/seed/anchaobone1/900/680" alt="两名垫上训练者在暗潮1v2骨科课程中进行双人暗潮擒拿术的贴身上步与卡位练习" width="900" height="680" loading="eager">
+        <figcaption>暗潮1v2骨科·双人上步卡位：重心先沉、肩线先行，接触点落在前臂中段而非手腕。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="about-h2">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="about-h2">为什么叫“暗潮1v2骨科”</h2>
+        <p>“暗潮”指向贴身后的隐蔽力线——不来势汹汹，却持续把人往错误方向推；“1v2”是对抗结构——一人要同时处理两个接触点；“骨科”是训练语境——全程围绕骨骼对位、关节角度与受力分配展开。</p>
+      </div>
+      <div class="split">
+        <div>
+          <ol class="numlist">
+            <li>
+              <span class="n">01</span>
+              <div>
+                <h3>以骨骼对位为起点</h3>
+                <p>暗潮1v2骨科的第一原则不是发力，而是对位。头、肩、髋三轴对齐之后，力量才有去处；一旦肩线塌陷，双人暗潮训练中的接触就会变成纯粹的力量对抗，招式也随之失效。</p>
+              </div>
+            </li>
+            <li>
+              <span class="n">02</span>
+              <div>
+                <h3>以接触点数量为变量</h3>
+                <p>一人对二人时，肩颈、前臂、髋侧会同时出现三个接触点。骨科对抗训练的要求是：任一时刻只允许一个接触点承担主约束，其余两点负责感知与引导，避免被判为多重压制。</p>
+              </div>
+            </li>
+            <li>
+              <span class="n">03</span>
+              <div>
+                <h3>以可复盘为验收标准</h3>
+                <p>每一条暗潮擒拿术动作都配有起始姿势、接触点、换位方向与结束条件四个要素。练完能说清四要素，才算完成一次有效训练，而不是靠模糊的“手感不错”。</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+        <figure>
+          <img src="https://picsum.photos/seed/anchaobone2/900/620" alt="暗潮1v2骨科教练在垫上示范盾形防御站位，两名学员分别位于左右侧观察接触点位置" width="900" height="620" loading="lazy">
+          <figcaption>盾形防御站位示范：双膝微屈、肘尖朝下、肩高髋低，为双人暗潮配合留出换位通道。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- MOVES -->
+  <section id="moves" aria-labelledby="moves-h2">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="moves-h2">暗潮1v2骨科招式库</h2>
+        <p>招式库按“双人暗潮配合”“一人对二人处理”“骨科对位细节”三类整理。支持关键词过滤与标签筛选，点击卡片下方的按钮可收藏招式或为招式记录点赞。</p>
+      </div>
+
+      <div class="searchrow">
+        <input type="search" id="moveSearch" placeholder="搜索招式，例如：卡位 / 换位 / 脱身 / 髋位" aria-label="搜索暗潮1v2骨科招式">
+        <button type="button" id="searchBtn">筛选</button>
+      </div>
+
+      <div class="filters" role="group" aria-label="招式分类筛选">
+        <button class="chip" data-cat="all" aria-pressed="true">全部</button>
+        <button class="chip" data-cat="双人暗潮" aria-pressed="false">双人暗潮</button>
+        <button class="chip" data-cat="一对二" aria-pressed="false">一对二处理</button>
+        <button class="chip" data-cat="骨科对位" aria-pressed="false">骨科对位</button>
+      </div>
+
+      <p class="result-note" id="resultNote" aria-live="polite"></p>
+
+      <div class="grid g3" id="moveGrid">
+
+        <article class="card" data-cat="双人暗潮" data-key="卡位 上步 前臂 暗潮 双人 配合">
+          <span class="tag">双人暗潮</span>
+          <h3>贴身卡位·前臂中段</h3>
+          <p>搭档先行上步，接触点锁定前臂中段，另一手虚扶肩外侧。暗潮1v2骨科的要点在于先沉髋再送臂，髋位一旦过高，卡位就会滑向手腕而失去结构。</p>
+          <div class="meta">
+            <button class="iconbtn like" type="button" data-count="28">👍 <span>28</span></button>
+            <button class="iconbtn save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="一对二" data-key="换位 通道 双人 对抗 引导">
+          <span class="tag amber">一对二处理</span>
+          <h3>换位通道·斜切脱身</h3>
+          <p>面对左右两个接触点时，向髋侧斜切半步，把双人暗潮的夹击面主动撕成一条通道。动作结束后立即回到盾形站位，保证骨科对抗训练结构不散。</p>
+          <div class="meta">
+            <button class="iconbtn like" type="button" data-count="41">👍 <span>41</span></button>
+            <button class="iconbtn save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="骨科对位" data-key="骨盆 髋位 对位 重心 轴">
+          <span class="tag">骨科对位</span>
+          <h3>骨盆中立位校准</h3>
+          <p>双人配合前先做三十秒的骨盆前后倾校准，确认髋位既不前顶也不后塌。暗潮擒拿术所有换位动作都依赖这一步，没有髋位就没有换位。</p>
+          <div class="meta">
+            <button class="iconbtn like" type="button" data-count="19">👍 <span>19</span></button>
+            <button class="iconbtn save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="一对二" data-key="锁点 前臂 脱身 感知">
+          <span class="tag amber">一对二处理</span>
+          <h3>双锁点识别与卸力</h3>
+          <p>当两人同时锁住肩颈与前臂，先判断哪一点是主约束，再用肩线转动把力量导向前臂，完成脱身。这一步是暗潮1v2骨科区分“慌张”与“处理”的分水岭。</p>
+          <div class="meta">
+            <button class="iconbtn like" type="button" data-count="52">👍 <span>52</span></button>
+            <button class="iconbtn save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="双人暗潮" data-key="节奏 慢速 拆招 搭档 同步">
+          <span class="tag">双人暗潮</span>
+          <h3>慢速拆招·同步呼吸</h3>
+          <p>两人以三秒一拍的节奏完成上步与卡位，呼吸同步则肩线同步。骨科对抗训练在慢速状态下更容易暴露骨盆代偿，这是暗潮训练最常见的隐藏问题。</p>
+          <div class="meta">
+            <button class="iconbtn like" type="button" data-count="33">👍 <span>33</span></button>
+            <button class="iconbtn save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="骨科对位" data-key="肘 关节 角度 支护 安全">
+          <span class="tag">骨科对位</span>
+          <h3>肘关节角度支护</h3>
+          <p>接触时肘角保持在九十度附近，既提供结构支撑，也避免关节被拉直。暗潮1v2骨科把肘角当成安全开关，角度失守即视为动作终止。</p>
+          <div class="meta">
+            <button class="iconbtn like" type="button" data-count="24">👍 <span>24</span></button>
+            <button class="iconbtn save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="一对二" data-key="盾形 站位 防御 重心 双人">
+          <span class="tag amber">一对二处理</span>
+          <h3>盾形站位·双人压制应对</h3>
+          <p>当两个对手同时压近，肩高髋低、肘尖朝下，把身体收成一面盾。骨科双人暗潮训练强调：盾形站位不追求进攻，只为争取半秒换位窗口。</p>
+          <div class="meta">
+            <button class="iconbtn like" type="button" data-count="37">👍 <span>37</span></button>
+            <button class="iconbtn save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="双人暗潮" data-key="交接 搭档 换手 信号 暗潮">
+          <span class="tag">双人暗潮</span>
+          <h3>搭档换手交接信号</h3>
+          <p>双人暗潮配合中，换手前用前臂轻压一次作为信号，交接时两人都降速半拍。暗潮擒拿术的稳定来自明确信号，而不是眼神猜测。</p>
+          <div class="meta">
+            <button class="iconbtn like" type="button" data-count="21">👍 <span>21</span></button>
+            <button class="iconbtn save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="骨科对位" data-key="脊柱 旋转 对位 换位 骨科">
+          <span class="tag">骨科对位</span>
+          <h3>胸椎旋转·换位启动</h3>
+          <p>换位的第一下不是脚，是胸椎旋转。胸椎带动肩线，肩线带动髋位，脚步自然跟上。骨科对抗训练把“先转胸再迈脚”作为硬性顺序要求。</p>
+          <div class="meta">
+            <button class="iconbtn like" type="button" data-count="29">👍 <span>29</span></button>
+            <button class="iconbtn save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="empty" id="emptyState">没有匹配到相关招式，请更换关键词，或切回“全部”分类查看暗潮1v2骨科的完整招式库。</div>
+    </div>
+  </section>
+
+  <!-- PLAN -->
+  <section id="plan" aria-labelledby="plan-h2">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="plan-h2">八周进阶：从拆招到限位对抗</h2>
+        <p>暗潮1v2骨科的八周计划遵循“慢速建立结构、中速建立节奏、限位建立判断”的顺序。每一周都有明确的验收动作，避免只练不评。</p>
+      </div>
+      <div class="split">
+        <ol class="timeline">
+          <li>
+            <h3>第1—2周：结构周</h3>
+            <p>只练骨盆中立位与盾形站位，每天两组、每组五分钟。此阶段不做任何锁点，重点是让双人暗潮配合中的接触稳定落在前臂中段。</p>
+          </li>
+          <li>
+            <h3>第3—4周：拆招周</h3>
+            <p>慢速三秒一拍，完成卡位、换位、交接三个基础动作。骨科对抗训练要求每次拆招后大声说出接触点数量，训练感知的精度。</p>
+          </li>
+          <li>
+            <h3>第5—6周：节奏周</h3>
+            <p>提速至一点五秒一拍，加入左右两侧的镜像练习。此时暗潮1v2骨科开始出现“换位通道”，学员需要在通道关闭前完成斜切。</p>
+          </li>
+          <li>
+            <h3>第7—8周：限位周</h3>
+            <p>在限定区域内进行一对二限位对抗，禁止拉直关节、禁止后仰倒地。每回合九十秒，重点记录脱身成功率与骨盆代偿次数。</p>
+          </li>
+        </ol>
+        <figure>
+          <img src="https://picsum.photos/seed/anchaobone3/900/640" alt="暗潮1v2骨科八周进阶训练现场，学员分组进行一对一限位对抗并记录脱身数据" width="900" height="640" loading="lazy">
+          <figcaption>限位对抗记录：每回合结束后填写脱身次数、骨盆代偿次数与接触点失守位置。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- BAND -->
+  <section class="band" aria-labelledby="band-h2">
+    <div class="wrap">
+      <div class="sec-head" style="color:#e6f2f6;margin-bottom:26px">
+        <h2 id="band-h2" style="color:#e6f2f6">训练数据与观察</h2>
+        <p style="color:#bdd6e1">以下为暗潮1v2骨科课程中持续记录的三项核心指标，用于判断双人暗潮训练是否真正进入结构阶段。</p>
+      </div>
+      <div class="grid">
+        <div class="cell"><strong>73%</strong><span>换位通道打开率</span><p>完成六周训练后，斜切换位在限位对抗中的成功率明显提升。</p></div>
+        <div class="cell"><strong>1.8s</strong><span>平均决策时间</span><p>识别主约束点所需时间，从初学的三点四秒缩短至一点八秒。</p></div>
+        <div class="cell"><strong>42%</strong><span>骨盆代偿下降</span><p>骨盆前顶或后塌的出现频率，在结构周结束后显著减少。</p></div>
+        <div class="cell"><strong>92%</strong><span>肘角保持率</span><p>接触过程中肘关节维持九十度附近的比例，直接关系安全边界。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COACH -->
+  <section id="coach" aria-labelledby="coach-h2">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="coach-h2">教练点评与训练手记</h2>
+        <p>暗潮1v2骨科的教学强调“点评先于加练”。下面是课程中反复出现的三类点评，它们几乎覆盖了双人暗潮配合里最常见的结构问题。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <span class="tag">点评一</span>
+          <h3>“髋太早，肩就白做了”</h3>
+          <p>很多学员一听到口令就把髋推出去，结果肩线还没转，换位就已经偏了。骨科对抗训练里，胸椎旋转先于髋位推进，顺序错了再快也没用。</p>
+          <div class="meta"><span>结构问题 · 高频</span></div>
+        </article>
+        <article class="card">
+          <span class="tag amber">点评二</span>
+          <h3>“你在追手，不是在找点”</h3>
+          <p>暗潮擒拿术的接触点是前臂，不是手掌。眼睛盯着对方的手就会不断追手，被带进被动位。把注意力放在对方肩线与髋位的相对关系上。</p>
+          <div class="meta"><span>感知问题 · 高频</span></div>
+        </article>
+        <article class="card">
+          <span class="tag">点评三</span>
+          <h3>“脱身之后没有回到结构”</h3>
+          <p>脱身成功只是半程，另外半程是回到盾形站位。暗潮1v2骨科在评分时把“恢复站位”单独计一项，避免练成只会逃跑的动作。</p>
+          <div class="meta"><span>节奏问题 · 中频</span></div>
+        </article>
+      </div>
+
+      <div class="panel" style="margin-top:26px">
+        <h3>训练手记：一次限位对抗的复盘</h3>
+        <p>第三回合开始后，左侧对手先以肩外侧接触，右侧对手随后卡住前臂。此时肩线与髋线出现约十五度的偏移，主约束落在肩颈一侧。处理方式是先让胸椎小幅旋转，把主约束导向前臂中段，再以斜切半步打开换位通道。复盘记录显示，这次脱身耗时一点六秒，骨盆代偿出现一次，肘角全程维持在九十五度附近。</p>
+        <div class="actions">
+          <button class="iconbtn like" type="button" data-count="116">👍 <span>116</span></button>
+          <button class="iconbtn" id="copyLink" type="button">🔗 复制本页链接</button>
+          <button class="iconbtn" id="shareBtn" type="button">📤 分享给搭档</button>
+          <button class="iconbtn" id="moreComments" type="button" aria-expanded="false">💬 展开更多讨论</button>
+        </div>
+        <ul class="comments">
+          <li><b>林教练：</b>肘角九十五度这个数据很关键，说明你在接触时没有把关节拉直，安全边界守住了。</li>
+          <li><b>学员阿岑：</b>我练暗潮1v2骨科最常犯的就是追手，看完这次复盘准备把注意力放到肩髋关系上。</li>
+        </ul>
+        <ul class="comments comment-more" id="moreCommentsList">
+          <li><b>学员老周：</b>换位通道打开的顺序是不是必须胸椎先行？我在第五周提速后总是卡住。</li>
+          <li><b>林教练：</b>是的，提速只改变速度，不改变顺序。胸椎带肩线，肩线带髋位，脚最后落地。</li>
+          <li><b>学员小满：</b>双人暗潮配合里换手信号用前臂轻压一次，比喊口令稳定很多，推荐给刚开始的搭档。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-h2">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="faq-h2">暗潮1v2骨科常见问题</h2>
+        <p>以下问题来自课程咨询与训练手记整理，涉及安全边界、搭档选择与训练频率。</p>
+      </div>
+      <ul class="faq" id="faqList">
+        <li>
+          <button class="q" type="button" aria-expanded="false">没有对抗基础，能直接练暗潮1v2骨科吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="a">可以，但前两周必须停留在结构周，只做骨盆中立位与盾形站位。暗潮1v2骨科的难度不在招式数量，而在结构是否稳定，基础薄弱时直接进入限位对抗，容易形成错误代偿。</div>
+        </li>
+        <li>
+          <button class="q" type="button" aria-expanded="false">双人暗潮配合需要身高接近吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="a">不强制。身高差超过十厘米时，接触点会自然上移到肩线附近，此时应把卡位目标改为前臂并适度降低重心。骨科对抗训练中，搭档差越是明显，越要提前沟通接触点位置。</div>
+        </li>
+        <li>
+          <button class="q" type="button" aria-expanded="false">一对一处理里，同时被两个人锁住怎么办？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="a">先判断主约束点，再决定换位方向。只有确认一个主约束后，才能用肩线转动把力量导向前臂完成卸力。暗潮擒拿术不鼓励同时对抗两个锁点，那会让结构瞬间崩塌。</div>
+        </li>
+        <li>
+          <button class="q" type="button" aria-expanded="false">每周练几次比较合适？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="a">建议每周两次拆招、一次限位对抗，间隔至少一天。暗潮1v2骨科的动作依赖神经适应，密集堆量反而会让骨盆代偿固化，宁少勿急。</div>
+        </li>
+        <li>
+          <button class="q" type="button" aria-expanded="false">训练中如何保证安全？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="a">三条硬性边界：肘角不拉直、不后仰倒地、不在失衡状态下继续加力。任一条件触发即终止动作。骨科对抗训练的安全不是靠垫子，而是靠角度与顺序。</div>
+        </li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="site" aria-label="页脚">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>暗潮1v2骨科</h4>
+        <p>一套围绕双人配合与一对二处理展开的结构化训练体系，强调骨骼对位、接触点数量与可复盘性。我们相信，暗潮1v2骨科的价值在于让每一次接触都能被解释。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#about">项目理念</a></li>
+          <li><a href="#moves">暗潮1v2骨科招式库</a></li>
+          <li><a href="#plan">八周进阶计划</a></li>
+          <li><a href="#coach">教练点评</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>训练主题</h4>
+        <ul>
+          <li><a href="#moves">双人暗潮配合</a></li>
+          <li><a href="#moves">骨科对抗训练</a></li>
+          <li><a href="#moves">暗潮擒拿术拆解</a></li>
+          <li><a href="#plan">限位对抗与复盘</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与提醒</h4>
+        <ul>
+          <li>课程咨询：contact@anchaobone.example</li>
+          <li>训练时段：每周二、四、六</li>
+          <li>安全提示：所有暗潮1v2骨科动作须在合格教练看护下完成。</li>
+        </ul>
+      </div>
+    </div>
+    <div class="bottom">
+      <span>© 2026 暗潮1v2骨科 · 骨科双人暗潮训练体系</span>
+      <span>本页内容为训练方法与经验记录，不构成医疗建议。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"暗潮1v2骨科",
+  "url":"https://anchaobone.example/",
+  "description":"暗潮1v2骨科聚焦骨科双人暗潮擒拿术与对抗训练，提供招式拆解、教练点评、八周进阶计划与安全要点。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"暗潮1v2骨科",
+    "description":"暗潮1v2骨科训练体系，围绕双人配合与一对二处理展开的结构化训练。"
+  },
+  "about":["暗潮1v2骨科","骨科双人暗潮","暗潮擒拿术","骨科对抗训练"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"没有对抗基础，能直接练暗潮1v2骨科吗？","acceptedAnswer":{"@type":"Answer","text":"可以，前两周停留在结构周，只做骨盆中立位与盾形站位，再进入拆招训练。"}},
+    {"@type":"Question","name":"双人暗潮配合需要身高接近吗？","acceptedAnswer":{"@type":"Answer","text":"不强制，身高差较大时把卡位目标改为前臂并适度降低重心，并提前沟通接触点位置。"}},
+    {"@type":"Question","name":"一对一处理里，同时被两个人锁住怎么办？","acceptedAnswer":{"@type":"Answer","text":"先判断主约束点，再用肩线转动把力量导向前臂完成卸力，确认后再选择换位方向。"}},
+    {"@type":"Question","name":"每周练几次比较合适？","acceptedAnswer":{"@type":"Answer","text":"建议每周两次拆招、一次限位对抗，间隔至少一天，避免骨盆代偿固化。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=860){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  /* 模板卡片：点赞 / 收藏 */
+  document.addEventListener('click',function(e){
+    var likeBtn=e.target.closest('.like');
+    if(likeBtn){
+      var span=likeBtn.querySelector('span');
+      var n=parseInt(span.textContent,10)||0;
+      if(likeBtn.classList.contains('on')){
+        likeBtn.classList.remove('on');
+        span.textContent=n-1;
+      }else{
+        likeBtn.classList.add('on');
+        span.textContent=n+1;
+        toast('已为这条暗潮1v2骨科招式点赞');
+      }
+      return;
+    }
+    var saveBtn=e.target.closest('.save');
+    if(saveBtn){
+      var on=saveBtn.classList.toggle('saved');
+      saveBtn.textContent=on?'★ 已收藏':'☆ 收藏';
+      toast(on?'已收藏该招式，可在进阶计划中专项练习':'已取消收藏');
+      return;
+    }
+  });
+
+  /* 招式搜索 + 标签筛选 */
+  var input=document.getElementById('moveSearch');
+  var searchBtn=document.getElementById('searchBtn');
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#moveGrid .card');
+  var note=document.getElementById('resultNote');
+  var empty=document.getElementById('emptyState');
+  var activeCat='all';
+
+  function filter(){
+    var kw=(input.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var key=(card.getAttribute('data-key')||'')+' '+card.textContent.toLowerCase();
+      var okCat=(activeCat==='all'||cat===activeCat);
+      var okKw=(!kw||key.indexOf(kw)>-1);
+      if(okCat&&okKw){
+        card.style.display='';
+        visible++;
+      }else{
+        card.style.display='none';
+      }
+    });
+    empty.classList.toggle('show',visible===0);
+    note.textContent=kw?('关键词“'+input.value.trim()+'”匹配到 '+visible+' 条暗潮1v2骨科招式'):('当前展示 '+visible+' 条暗潮1v2骨科招式');
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      activeCat=chip.getAttribute('data-cat');
+      filter();
+    });
+  });
+  input.addEventListener('input',filter);
+  searchBtn.addEventListener('click',filter);
+  filter();
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('#faqList .q').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var expanded=btn.getAttribute('aria-expanded')==='true';
+      btn.setAttribute('aria-expanded',expanded?'false':'true');
+      var ans=btn.nextElementSibling;
+      ans.classList.toggle('open',!expanded);
+    });
+  });
+
+  /* 展开更多讨论 */
+  var moreBtn=document.getElementById('moreComments');
+  var moreList=document.getElementById('moreCommentsList');
+  moreBtn.addEventListener('click',function(){
+    var open=moreList.classList.toggle('show');
+    moreBtn.setAttribute('aria-expanded',open?'true':'false');
+    moreBtn.textContent=open?'💬 收起讨论':'💬 展开更多讨论';
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('本页链接已复制，可发给你的暗潮1v2骨科搭档');
+      },function(){
+        toast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      toast('本页链接：'+url);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    var text='暗潮1v2骨科训练手记：一次限位对抗的完整复盘，推荐一起拆招。';
+    if(navigator.share){
+      navigator.share({title:'暗潮1v2骨科',text:text,url:window.location.href}).catch(function(){});
+    }else{
+      toast('已生成分享文案：'+text);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>520);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
