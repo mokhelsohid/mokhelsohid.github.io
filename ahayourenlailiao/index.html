@@ -1,0 +1,1008 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>啊哈~有人来了~啊哈_来客提示音创意_迎宾氛围小物</title>
+<meta name="description" content="啊哈~有人来了~啊哈，一个把来客惊喜变成日常氛围的创意品牌，提供迎宾提示音、门铃氛围灯与问候小物，让每一次有人来都被温柔记住。">
+<meta name="keywords" content="啊哈~有人来了~啊哈,来客提示音,迎宾氛围,门铃创意,欢迎小物">
+<meta name="theme-color" content="#2f3e8f">
+<link rel="canonical" href="https://www.ahayourenlaile.example/">
+<meta property="og:title" content="啊哈~有人来了~啊哈_来客提示音创意_迎宾氛围小物">
+<meta property="og:description" content="把来客惊喜变成日常氛围：提示音、氛围灯与问候小物，让每一次有人来都被温柔记住。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+<style>
+  :root{
+    --ink:#1d2247;
+    --ink-soft:#4a5178;
+    --primary:#2f3e8f;
+    --primary-2:#5a6bd8;
+    --accent:#e8a33d;
+    --accent-2:#ff8f6b;
+    --paper:#f5f7fc;
+    --card:#ffffff;
+    --line:#dfe4f2;
+    --radius:18px;
+    --shadow:0 10px 30px rgba(29,34,71,.10);
+    --shadow-lg:0 18px 46px rgba(29,34,71,.16);
+    --maxw:1180px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    color:var(--ink);
+    background:var(--paper);
+    line-height:1.8;
+    font-size:1rem;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--primary);text-decoration:none}
+  a:hover,a:focus{color:var(--accent-2);text-decoration:underline}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+  h1,h2,h3{line-height:1.35;letter-spacing:.2px}
+  h2{font-size:clamp(1.4rem,2.6vw,2rem);margin:0 0 .6em}
+  h3{font-size:clamp(1.05rem,1.6vw,1.2rem);margin:0 0 .5em}
+  p{margin:0 0 1em}
+  .wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.15rem}
+  .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+  /* 顶部进度条 */
+  #progress{position:fixed;top:0;left:0;height:4px;width:0;background:linear-gradient(90deg,var(--primary-2),var(--accent));z-index:60}
+
+  /* 头部 */
+  .site-head{
+    position:sticky;top:0;z-index:50;
+    background:rgba(245,247,252,.88);
+    backdrop-filter:blur(12px);
+    border-bottom:1px solid var(--line);
+  }
+  .head-inner{display:flex;align-items:center;gap:1rem;min-height:64px}
+  .logo{
+    font-weight:800;font-size:1.02rem;color:var(--primary);
+    display:inline-flex;align-items:center;gap:.45rem;line-height:1.2;
+    max-width:62%;letter-spacing:.3px;
+  }
+  .logo:hover{text-decoration:none;color:var(--primary-2)}
+  .logo-dot{width:11px;height:11px;border-radius:50%;background:var(--accent);flex:0 0 auto;box-shadow:0 0 0 4px rgba(232,163,61,.18)}
+  .nav-toggle{
+    margin-left:auto;border:1px solid var(--line);background:var(--card);
+    border-radius:12px;padding:.45rem .7rem;font-size:.9rem;color:var(--ink);
+    cursor:pointer;display:inline-flex;align-items:center;gap:.4rem;
+  }
+  .nav-toggle:hover{background:#eef2ff}
+  nav.main-nav{
+    margin-left:auto;
+  }
+  nav.main-nav ul{
+    list-style:none;display:flex;gap:.2rem;margin:0;padding:0;flex-wrap:wrap
+  }
+  nav.main-nav a{
+    display:block;padding:.45rem .72rem;border-radius:10px;color:var(--ink-soft);
+    font-size:.93rem;font-weight:500;
+  }
+  nav.main-nav a:hover,nav.main-nav a:focus{background:#e9edfb;color:var(--primary);text-decoration:none}
+  nav.main-nav a[aria-current="true"]{color:var(--primary);background:#e3e8fb}
+
+  @media (max-width:860px){
+    .nav-toggle{display:inline-flex}
+    nav.main-nav{
+      position:absolute;left:0;right:0;top:100%;
+      background:var(--card);border-bottom:1px solid var(--line);
+      box-shadow:var(--shadow);
+      max-height:0;overflow:hidden;transition:max-height .28s ease;
+      margin-left:0;
+    }
+    nav.main-nav.open{max-height:420px}
+    nav.main-nav ul{flex-direction:column;padding:.5rem 1.15rem 1rem;gap:.1rem}
+    nav.main-nav a{padding:.7rem .6rem;font-size:1rem}
+  }
+  @media (min-width:861px){
+    .nav-toggle{display:none}
+  }
+
+  /* HERO */
+  .hero{
+    position:relative;overflow:hidden;
+    background:
+      radial-gradient(1200px 520px at 82% -8%, rgba(90,107,216,.22), transparent 62%),
+      radial-gradient(760px 420px at 6% 12%, rgba(232,163,61,.18), transparent 60%),
+      linear-gradient(160deg,#ffffff 0%,#eef1fb 100%);
+    padding:clamp(2.2rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.6rem);
+    border-bottom:1px solid var(--line);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;font-weight:700;
+    color:var(--primary);background:#e6ebfd;border-radius:999px;padding:.32rem .85rem;margin-bottom:1rem;
+    letter-spacing:.6px;
+  }
+  .hero h1{font-size:clamp(1.75rem,4.6vw,2.9rem);margin:0 0 .7rem;letter-spacing:.5px}
+  .hero h1 em{font-style:normal;color:var(--primary-2)}
+  .hero-lead{font-size:clamp(1rem,1.5vw,1.12rem);color:var(--ink-soft);max-width:46rem}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+    padding:.78rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;cursor:pointer;
+    border:1px solid transparent;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+  }
+  .btn-primary{background:linear-gradient(135deg,var(--primary),var(--primary-2));color:#fff;box-shadow:0 10px 22px rgba(47,62,143,.28)}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 30px rgba(47,62,143,.34);text-decoration:none;color:#fff}
+  .btn-ghost{background:var(--card);color:var(--primary);border-color:var(--line)}
+  .btn-ghost:hover{background:#eef2ff;transform:translateY(-2px);text-decoration:none}
+  .hero-visual{position:relative}
+  .hero-visual img{
+    border-radius:26px;box-shadow:var(--shadow-lg);border:6px solid #fff;
+  }
+  .chirp-badge{
+    position:absolute;left:-14px;bottom:22px;
+    background:var(--card);border:1px solid var(--line);border-radius:16px;
+    padding:.6rem .9rem;box-shadow:var(--shadow);font-size:.8rem;color:var(--ink-soft);
+    display:flex;gap:.55rem;align-items:center;max-width:80%;
+  }
+  .chirp-badge strong{color:var(--primary);display:block;font-size:.86rem}
+  .pulse{
+    width:12px;height:12px;border-radius:50%;background:var(--accent);flex:0 0 auto;
+    animation:pulse 1.9s infinite;
+  }
+  @keyframes pulse{
+    0%{box-shadow:0 0 0 0 rgba(232,163,61,.55)}
+    70%{box-shadow:0 0 0 13px rgba(232,163,61,0)}
+    100%{box-shadow:0 0 0 0 rgba(232,163,61,0)}
+  }
+  @media (max-width:820px){
+    .hero-grid{grid-template-columns:1fr}
+    .hero-visual{order:-1}
+    .chirp-badge{left:8px;bottom:10px}
+  }
+
+  /* 数据条 */
+  .stats{background:var(--card);border-bottom:1px solid var(--line)}
+  .stats-grid{
+    display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.5rem 0;
+  }
+  .stat{padding:.4rem .2rem;border-left:3px solid transparent;padding-left:.9rem}
+  .stat:nth-child(1){border-left-color:var(--primary-2)}
+  .stat:nth-child(2){border-left-color:var(--accent)}
+  .stat:nth-child(3){border-left-color:var(--accent-2)}
+  .stat:nth-child(4){border-left-color:#6fc5b0}
+  .stat b{display:block;font-size:clamp(1.25rem,2.4vw,1.7rem);color:var(--primary);line-height:1.2}
+  .stat span{font-size:.86rem;color:var(--ink-soft)}
+  @media (max-width:700px){.stats-grid{grid-template-columns:repeat(2,1fr);gap:1rem 0.8rem}}
+
+  /* 通用区块 */
+  section.block{padding:clamp(2.4rem,5.5vw,4rem) 0}
+  .block-head{max-width:58rem;margin-bottom:1.9rem}
+  .kicker{
+    font-size:.8rem;font-weight:800;letter-spacing:2px;color:var(--accent);
+    text-transform:uppercase;display:block;margin-bottom:.5rem;
+  }
+  .block-head p{color:var(--ink-soft)}
+  .alt{background:linear-gradient(180deg,#ffffff,#f0f3fd)}
+
+  /* 卡片网格 */
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:1.2rem}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.35rem 1.3rem;box-shadow:0 4px 14px rgba(29,34,71,.05);
+    transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+  }
+  .card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#c9d3f5}
+  .card h3{color:var(--primary)}
+  .card p{color:var(--ink-soft);font-size:.95rem;margin-bottom:.7rem}
+  .card .tagline{
+    display:inline-block;font-size:.76rem;font-weight:700;color:var(--primary-2);
+    background:#eef2ff;border-radius:999px;padding:.18rem .7rem;
+  }
+  .card-img{
+    border-radius:12px;overflow:hidden;margin:-1.35rem -1.3rem 1.05rem;
+    aspect-ratio:16/10;background:#e9edfb;
+  }
+  .card-img img{width:100%;height:100%;object-fit:cover;transition:transform .45s ease}
+  .card:hover .card-img img{transform:scale(1.05)}
+
+  /* 筛选 */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-bottom:1.5rem}
+  .chip{
+    border:1px solid var(--line);background:var(--card);color:var(--ink-soft);
+    padding:.42rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;font-weight:600;
+    transition:all .18s ease;
+  }
+  .chip:hover{background:#eef2ff;color:var(--primary)}
+  .chip[aria-pressed="true"]{background:linear-gradient(135deg,var(--primary),var(--primary-2));color:#fff;border-color:transparent;box-shadow:0 8px 18px rgba(47,62,143,.24)}
+  .search-wrap{position:relative;margin-left:auto;min-width:230px;flex:0 1 300px}
+  .search-wrap input{
+    width:100%;padding:.62rem .95rem .62rem 2.3rem;border-radius:999px;
+    border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:.92rem;
+  }
+  .search-wrap input:focus{border-color:var(--primary-2);box-shadow:0 0 0 4px rgba(90,107,216,.14);outline:none}
+  .search-wrap svg{position:absolute;left:.85rem;top:50%;transform:translateY(-50%);width:16px;height:16px;fill:none;stroke:var(--ink-soft);stroke-width:2}
+  .empty-tip{
+    display:none;padding:1.6rem;text-align:center;color:var(--ink-soft);
+    background:var(--card);border:1px dashed var(--line);border-radius:var(--radius);
+  }
+  .empty-tip.show{display:block}
+  @media (max-width:640px){.search-wrap{margin-left:0;flex:1 1 100%;min-width:0}}
+
+  /* 观点/物件列表 */
+  .story{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.4rem}
+  .story-item{
+    background:var(--card);border-radius:var(--radius);border:1px solid var(--line);
+    padding:1.4rem;position:relative;overflow:hidden;
+  }
+  .story-item::before{
+    content:"";position:absolute;inset:0 auto 0 0;width:4px;
+    background:linear-gradient(180deg,var(--primary-2),var(--accent));
+  }
+  .story-item h3{margin-top:.2rem}
+  .story-item p{font-size:.95rem;color:var(--ink-soft)}
+
+  /* 时间线 */
+  .timeline{list-style:none;margin:0;padding:0;position:relative}
+  .timeline::before{
+    content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;
+    background:linear-gradient(180deg,var(--primary-2),#d9e0f6);
+  }
+  .timeline li{position:relative;padding:0 0 1.5rem 2.4rem}
+  .timeline li::before{
+    content:"";position:absolute;left:2px;top:.55rem;width:16px;height:16px;border-radius:50%;
+    background:#fff;border:3px solid var(--primary-2);box-shadow:0 0 0 3px rgba(90,107,216,.14);
+  }
+  .timeline .t-date{font-weight:800;color:var(--accent-2);font-size:.86rem;letter-spacing:.5px}
+  .timeline h3{font-size:1.02rem;margin:.15rem 0 .3rem}
+  .timeline p{font-size:.94rem;color:var(--ink-soft);margin:0}
+
+  /* 图片带 */
+  .media-band{display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center}
+  .media-band img{border-radius:22px;box-shadow:var(--shadow-lg)}
+  .quote-box{
+    background:linear-gradient(150deg,var(--primary),#3d4fa8);
+    color:#fff;border-radius:22px;padding:clamp(1.3rem,3vw,2.2rem);
+    box-shadow:var(--shadow-lg);
+  }
+  .quote-box p{color:#e8ecff;font-size:1rem}
+  .quote-box strong{color:#ffd79a}
+  @media (max-width:820px){.media-band{grid-template-columns:1fr}}
+
+  /* 评价 */
+  .reviews{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.2rem}
+  .review{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+    display:flex;flex-direction:column;gap:.6rem;
+  }
+  .review .who{display:flex;align-items:center;gap:.7rem}
+  .avatar{
+    width:42px;height:42px;border-radius:50%;flex:0 0 auto;
+    background:linear-gradient(135deg,var(--primary-2),var(--accent));
+    display:grid;place-items:center;color:#fff;font-weight:800;font-size:.95rem;
+  }
+  .who b{display:block;font-size:.94rem}
+  .who span{font-size:.8rem;color:var(--ink-soft)}
+  .stars{color:var(--accent);letter-spacing:2px;font-size:.9rem}
+  .review p{font-size:.93rem;color:var(--ink-soft);margin:0}
+  .review-actions{display:flex;gap:.5rem;align-items:center;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line)}
+  .mini-btn{
+    border:1px solid var(--line);background:#fff;border-radius:999px;padding:.28rem .72rem;
+    font-size:.8rem;cursor:pointer;color:var(--ink-soft);display:inline-flex;gap:.32rem;align-items:center;
+    transition:all .18s ease;
+  }
+  .mini-btn:hover{background:#eef2ff;color:var(--primary);border-color:#cdd6f7}
+  .mini-btn.active{background:linear-gradient(135deg,var(--primary),var(--primary-2));color:#fff;border-color:transparent}
+  .mini-btn.saved{background:#fff4e2;color:#a06a12;border-color:#f0cf9a}
+
+  /* FAQ */
+  .faq-list{display:grid;gap:.7rem;max-width:62rem}
+  details.faq{
+    background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;
+    transition:border-color .18s ease,box-shadow .18s ease;
+  }
+  details.faq[open]{border-color:#c6d0f6;box-shadow:var(--shadow)}
+  details.faq summary{
+    cursor:pointer;padding:1rem 1.15rem;font-weight:700;color:var(--primary);
+    list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-size:.98rem;
+  }
+  details.faq summary::-webkit-details-marker{display:none}
+  details.faq summary::after{
+    content:"＋";color:var(--accent-2);font-weight:800;font-size:1.05rem;flex:0 0 auto;transition:transform .2s ease;
+  }
+  details.faq[open] summary::after{content:"－";transform:rotate(180deg)}
+  details.faq .ans{padding:0 1.15rem 1.1rem;color:var(--ink-soft);font-size:.94rem}
+
+  /* 订阅/联系方式 */
+  .cta-band{
+    background:linear-gradient(140deg,#232c63,#2f3e8f 55%,#4453b8);
+    color:#fff;border-radius:26px;padding:clamp(1.7rem,4vw,3rem);
+    box-shadow:var(--shadow-lg);
+  }
+  .cta-band h2{color:#fff}
+  .cta-band p{color:#dbe2ff}
+  .cta-form{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+  .cta-form input{
+    flex:1 1 240px;padding:.8rem 1.1rem;border-radius:999px;border:1px solid rgba(255,255,255,.35);
+    background:rgba(255,255,255,.12);color:#fff;font-size:.94rem;
+  }
+  .cta-form input::placeholder{color:#c8d1ff}
+  .cta-form input:focus{outline:none;border-color:#ffd79a;background:rgba(255,255,255,.2)}
+  .cta-xing{content:"";display:inline-block;width:26px;height:2px;background:var(--accent);margin-bottom:.7rem;border-radius:2px}
+
+  /* 页脚 */
+  footer.site-foot{background:#1a2048;color:#c6cdee;margin-top:clamp(2rem,5vw,3.4rem);padding:2.6rem 0 1.4rem}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+  footer.site-foot h3{color:#fff;font-size:.98rem;margin-bottom:.8rem}
+  footer.site-foot ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+  footer.site-foot a{color:#b9c2e8;font-size:.9rem}
+  footer.site-foot a:hover{color:#ffd79a;text-decoration:none}
+  footer.site-foot p{font-size:.9rem;color:#a9b3dd}
+  .foot-bottom{
+    border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+    display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#93a0cf;
+  }
+  @media (max-width:820px){.foot-grid{grid-template-columns:1fr 1fr}}
+  @media (max-width:520px){.foot-grid{grid-template-columns:1fr}}
+
+  /* 回到顶部 */
+  #toTop{
+    position:fixed;right:1.1rem;bottom:1.2rem;z-index:55;
+    width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+    background:linear-gradient(135deg,var(--primary),var(--primary-2));color:#fff;
+    box-shadow:0 10px 24px rgba(47,62,143,.36);
+    display:grid;place-items:center;font-size:1.05rem;
+    opacity:0;visibility:hidden;transform:translateY(12px);transition:all .25s ease;
+  }
+  #toTop.show{opacity:1;visibility:visible;transform:translateY(0)}
+  #toTop:hover{transform:translateY(-3px)}
+
+  /* Toast */
+  #toast{
+    position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+    background:#1d2247;color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-size:.9rem;
+    box-shadow:0 12px 30px rgba(0,0,0,.28);opacity:0;visibility:hidden;
+    transition:all .25s ease;z-index:70;max-width:88vw;text-align:center;
+  }
+  #toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+  /* 弹窗 */
+  .modal{
+    position:fixed;inset:0;z-index:80;display:none;place-items:center;padding:1rem;
+    background:rgba(18,22,52,.55);backdrop-filter:blur(3px);
+  }
+  .modal.open{display:grid}
+  .modal-card{
+    background:var(--card);border-radius:20px;max-width:520px;width:100%;
+    padding:1.6rem;box-shadow:var(--shadow-lg);position:relative;max-height:86vh;overflow:auto;
+  }
+  .modal-card h3{margin-bottom:.5rem;color:var(--primary)}
+  .modal-card p{font-size:.94rem;color:var(--ink-soft)}
+  .modal-close{
+    position:absolute;top:.7rem;right:.8rem;border:none;background:#eef2ff;color:var(--primary);
+    width:34px;height:34px;border-radius:50%;cursor:pointer;font-size:1rem;
+  }
+  .modal-close:hover{background:#dfe6fb}
+  .field{display:grid;gap:.35rem;margin-bottom:.8rem}
+  .field label{font-size:.86rem;font-weight:700;color:var(--ink)}
+  .field input,.field textarea{
+    width:100%;padding:.62rem .8rem;border-radius:10px;border:1px solid var(--line);
+    font-size:.92rem;font-family:inherit;background:#fbfcff;color:var(--ink);
+  }
+  .field input:focus,.field textarea:focus{outline:none;border-color:var(--primary-2);box-shadow:0 0 0 4px rgba(90,107,216,.14)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<div id="progress" aria-hidden="true"></div>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="logo" href="#top" aria-label="啊哈~有人来了~啊哈 首页">
+      <span class="logo-dot" aria-hidden="true"></span>
+      <span>啊哈~有人来了~啊哈</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">
+      <span aria-hidden="true">☰</span> 菜单
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#idea">品牌理念</a></li>
+        <li><a href="#products">提示音小物</a></li>
+        <li><a href="#scenes">来客场景</a></li>
+        <li><a href="#news">新鲜动态</a></li>
+        <li><a href="#voices">体验者说</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">来客惊喜 · 日常氛围 · 温柔提醒</span>
+        <h1 id="heroTitle">啊哈~有人来了~啊哈，<em>把每一次敲门都变成小小惊喜</em></h1>
+        <p class="hero-lead">我们相信，门铃不该只是提醒，而是一句带着笑意的寒暄。围绕“啊哈~有人来了~啊哈”这句轻快的招呼，品牌把迎宾提示音、氛围灯与门口小物重新编排，让访客、外卖、邻居与家人，每一次抵达都留下被记住的瞬间。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">看看提示音小物</a>
+          <a class="btn btn-ghost" href="#idea">读读我们的想法</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1558002038-1055907df827?auto=format&fit=crop&w=900&q=80" width="900" height="700" loading="eager" alt="暖光门廊上的无线门铃与迎宾氛围灯，门口有人到来时亮起一盏柔和的光">
+        <div class="chirp-badge">
+          <span class="pulse" aria-hidden="true"></span>
+          <span><strong>门口有人来了</strong>一声“啊哈~有人来了~啊哈”先亮灯，再微笑。</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据条 -->
+  <section class="stats" aria-label="品牌数据">
+    <div class="wrap stats-grid">
+      <div class="stat"><b>18款</b><span>来客提示音与氛围小物</span></div>
+      <div class="stat"><b>42城</b><span>体验者寄回的门口故事</span></div>
+      <div class="stat"><b>9.6分</b><span>提示音创意满意度</span></div>
+      <div class="stat"><b>3秒</b><span>完成一次迎宾氛围设置</span></div>
+    </div>
+  </section>
+
+  <!-- 品牌理念 -->
+  <section class="block" id="idea" aria-labelledby="ideaTitle">
+    <div class="wrap">
+      <div class="block-head">
+        <span class="kicker">Brand Idea</span>
+        <h2 id="ideaTitle">为什么一句“啊哈~有人来了~啊哈”值得被认真设计</h2>
+        <p>在一天里，门口是最容易发生惊喜的地方：快递员、老朋友、临时到访的家人，或者只是想确认你安全到家的邻居。传统门铃把所有抵达都压缩成一声急促的蜂鸣，听久了只剩压力。我们想把这条声音通道还给人情味，用一句轻快的招呼开场，再用光、色、节奏与材质，把“有人来了”变成一件值得期待的小事。</p>
+      </div>
+
+      <div class="story">
+        <article class="story-item">
+          <span class="tagline">声音设计</span>
+          <h3>先打招呼，再提示</h3>
+          <p>我们把“啊哈~有人来了~啊哈”拆成三段节奏：气声般的开场、上扬的中段、带着笑意的收尾。提示音不是警报，而像邻居在门口探头说了一句。音量分级可按白天、夜间、午休三种场景切换，避免打扰。</p>
+        </article>
+        <article class="story-item">
+          <span class="tagline">光的语言</span>
+          <h3>用一盏灯替你先开口</h3>
+          <p>有人来时，门廊灯先亮起一圈暖橘，再渐变为柔白，像把门口从室内生活的边缘点亮。灯光与提示音同步触发，让听障家人也能凭视觉感知来客，也让夜里回家的人不必摸黑找钥匙。</p>
+        </article>
+        <article class="story-item">
+          <span class="tagline">材质与手感</span>
+          <h3>拿在手上是温润的</h3>
+          <p>外壳采用细砂触感涂层，按键下压有轻微回弹，不发出刺耳机械声。我们把接缝藏进灯带里，让轮廓只留下一条柔和弧线——它也愿意被摆在玄关、书架或阳台门口，成为家里的一部分。</p>
+        </article>
+        <article class="story-item">
+          <span class="tagline">边界与尊重</span>
+          <h3>不侵入邻里的安静</h3>
+          <p>提示音可独立设置为仅室内响铃，或室内与门口小灯联动。我们默认关闭穿透力强的外放模式，也提供邻里友好时段，避免“啊哈~有人来了~啊哈”在深夜变成别人的负担，这是品牌最看重的分寸。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 产品筛选 -->
+  <section class="block alt" id="products" aria-labelledby="productsTitle">
+    <div class="wrap">
+      <div class="block-head">
+        <span class="kicker">Products</span>
+        <h2 id="productsTitle">来客提示音小物与迎宾氛围产品</h2>
+        <p>下面这些产品都围绕同一个瞬间展开：门口有人。你可以按用途筛选，也可以直接搜索“灯”“门铃”“提示音”“欢迎牌”等词，找到最适合自家门口的那一件。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="产品筛选">
+        <button class="chip" data-tag="全部" aria-pressed="true">全部</button>
+        <button class="chip" data-tag="提示音" aria-pressed="false">提示音</button>
+        <button class="chip" data-tag="氛围灯" aria-pressed="false">氛围灯</button>
+        <button class="chip" data-tag="欢迎牌" aria-pressed="false">欢迎牌</button>
+        <button class="chip" data-tag="便携" aria-pressed="false">便携</button>
+        <div class="search-wrap">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="16.5" y1="16.5" x2="21" y2="21"></line></svg>
+          <label class="sr" for="productSearch">搜索提示音小物</label>
+          <input id="productSearch" type="search" placeholder="搜索：提示音 / 氛围灯 / 欢迎牌" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="cards" id="productGrid">
+        <article class="card" data-tag="提示音 便携" data-name="啊哈门铃迷你版">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1513442542250-854d436a73f2?auto=format&fit=crop&w=700&q=80" width="700" height="438" loading="lazy" alt="放置在木质台面上的迷你无线门铃，按键旁亮着提示灯"></div>
+          <span class="tagline">提示音 · 便携</span>
+          <h3>啊哈门铃·迷你版</h3>
+          <p>掌心大小的无线门铃，内置“啊哈~有人来了~啊哈”三段提示音。支持室内铃体与门口按键分离，适合租房与临时摊位，磁吸底座一贴就用。</p>
+        </article>
+        <article class="card" data-tag="氛围灯 提示音" data-name="迎宾光弧壁灯">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1524484485831-a92ffc0de03f?auto=format&fit=crop&w=700&q=80" width="700" height="438" loading="lazy" alt="玄关墙上的一盏弧形壁灯亮起暖光，光带迎向门口方向"></div>
+          <span class="tagline">氛围灯 · 提示音</span>
+          <h3>迎宾光弧壁灯</h3>
+          <p>有人按下门口按钮，壁灯从门边向玄关蔓延一条暖光弧线，同时室内响起轻柔招呼。支持三档亮度，夜间自动降到不刺眼的程度。</p>
+        </article>
+        <article class="card" data-tag="欢迎牌 氛围灯" data-name="会说话的欢迎牌">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=700&q=80" width="700" height="438" loading="lazy" alt="门边挂着的木质欢迎牌，边缘嵌着细长灯带，写着欢迎字样"></div>
+          <span class="tagline">欢迎牌 · 氛围灯</span>
+          <h3>会说话的欢迎牌</h3>
+          <p>一块愿意在来客时亮起来的木牌。灯带缓慢呼吸，配合门铃触发，把“啊哈~有人来了~啊哈”的招呼写在光里，也让门口在傍晚更好认。</p>
+        </article>
+        <article class="card" data-tag="提示音" data-name="午睡免扰提示铃">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=700&q=80" width="700" height="438" loading="lazy" alt="客厅茶几上的白色提示铃，旁边放着一杯水和翻开的书"></div>
+          <span class="tagline">提示音</span>
+          <h3>午睡免扰提示铃</h3>
+          <p>为有宝宝或午休习惯的家庭准备。来客时只亮灯、轻震，不响铃；醒来后再补一次语音提示，让“有人来了”的提醒不打扰休息节奏。</p>
+        </article>
+        <article class="card" data-tag="便携 欢迎牌" data-name="门口小立牌">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1484101403633-562f891dc89a?auto=format&fit=crop&w=700&q=80" width="700" height="438" loading="lazy" alt="门口地面上的小巧立牌，提醒来客轻轻敲门"></div>
+          <span class="tagline">欢迎牌 · 便携</span>
+          <h3>门口小立牌</h3>
+          <p>可更换字卡的欢迎立牌，适合书房、工作室、民宿门口。来客按下门铃后，立牌背光微微亮起，像有人在里面应了一声。</p>
+        </article>
+        <article class="card" data-tag="氛围灯 便携" data-name="来客提灯">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=700&q=80" width="700" height="438" loading="lazy" alt="阳台栏杆上挂着的一盏小型提灯，散发柔和暖光"></div>
+          <span class="tagline">氛围灯 · 便携</span>
+          <h3>来客提灯</h3>
+          <p>可以带去门口、院子或露台的小提灯。来客按下按钮时提灯亮起并轻轻“啊哈”一声，适合傍晚聚会、露营与临时迎宾区。</p>
+        </article>
+      </div>
+
+      <p class="empty-tip" id="emptyTip">没有找到匹配的小物，换个关键词试试，比如“灯”“门铃”“欢迎牌”。</p>
+    </div>
+  </section>
+
+  <!-- 来客场景 -->
+  <section class="block" id="scenes" aria-labelledby="scenesTitle">
+    <div class="wrap">
+      <div class="block-head">
+        <span class="kicker">Scenes</span>
+        <h2 id="scenesTitle">一天里的四个门口瞬间</h2>
+        <p>“有人来了”从来不只发生在一种时刻。我们和体验者一起记录了门口最常见的光景，并把它们写成提示音的四种节奏，让产品先理解场景，再发出声音。</p>
+      </div>
+      <div class="media-band">
+        <div>
+          <ul class="timeline">
+            <li>
+              <span class="t-date">07:20 · 晨间</span>
+              <h3>邻居送来刚出炉的面包</h3>
+              <p>提示音以轻短的“啊哈”开场，音量偏低，灯带亮起柔和的晨光白。早起的人不需要被吓一跳，只需要知道门口有人在等。</p>
+            </li>
+            <li>
+              <span class="t-date">12:40 · 午间</span>
+              <h3>孩子放学回家按门铃</h3>
+              <p>铃声会多停留半拍，像在回应门外的脚步声。玄关灯闪两下，让屋里的人一眼知道是家人回来了，而不是陌生人。</p>
+            </li>
+            <li>
+              <span class="t-date">18:55 · 傍晚</span>
+              <h3>外卖和快递陆续抵达</h3>
+              <p>傍晚是门口最忙的时段。提示音切换为清晰的三连音，配合门口小灯亮起，提醒你开门时也能顺便看清地面。</p>
+            </li>
+            <li>
+              <span class="t-date">22:30 · 深夜</span>
+              <h3>加班后朋友来送热汤</h3>
+              <p>夜间模式只保留最轻的一声“啊哈~有人来了~啊哈”，灯带不刺眼地亮起又渐暗，给晚归的人留一盏不喧哗的迎宾灯。</p>
+            </li>
+          </ul>
+        </div>
+        <div class="quote-box">
+          <span class="cta-xing" aria-hidden="true"></span>
+          <h3 style="color:#fff">门口，是家与世界的接缝</h3>
+          <p>我们花了很多时间研究“门被敲响”这件事：它既打断了室内正在进行的安静，也带来一段新的关系。产品要做的不是放大打扰，而是把打扰变成一种被期待的<b>小惊喜</b>。</p>
+          <p>所以从提示音的呼吸感，到灯光的渐变速度，再到按钮按下的回弹力度，我们都尽量让它像一句自然的招呼，而不是一次机械的通知。</p>
+          <p style="margin-bottom:0">这也是“啊哈~有人来了~啊哈”最想传递的东西：<b>有人来，是一件好事。</b></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 新鲜动态 -->
+  <section class="block alt" id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="block-head">
+        <span class="kicker">Journal</span>
+        <h2 id="newsTitle">来客提示音与迎宾氛围的新鲜动态</h2>
+        <p>关于声音、光与门口的小记录，持续更新。下面的文字来自品牌团队的日常观察与产品笔记，也欢迎你把你家门口的故事讲给我们听。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=700&q=80" width="700" height="438" loading="lazy" alt="窗边的桌面放着笔记本与提示音设备，记录门口声音设计笔记"></div>
+          <span class="tagline">2026 / 11</span>
+          <h3>把提示音录了 37 遍之后</h3>
+          <p>为了让那句“啊哈~有人来了~啊哈”听起来不像录音棚产物，我们把采样搬到真实楼梯间、走廊和玄关，保留一点空气的回声，让它更像有人站在门外说话。</p>
+        </article>
+        <article class="card">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=700&q=80" width="700" height="438" loading="lazy" alt="夜间玄关亮着一盏小灯，门口方向有柔和的迎宾光"></div>
+          <span class="tagline">2026 / 10</span>
+          <h3>夜间模式为什么调暗三成</h3>
+          <p>测试者反馈，深夜来客时，最容易让人不适的不是声音，而是突然亮起的强光。我们把夜间灯带亮度下调三成，并把渐变时间拉长，让眼睛有适应的余地。</p>
+        </article>
+        <article class="card">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=700&q=80" width="700" height="438" loading="lazy" alt="社区小店里挂着欢迎牌，柜台上摆放来客提示音小物"></div>
+          <span class="tagline">2026 / 09</span>
+          <h3>和街角小店一起改造迎宾区</h3>
+          <p>我们为社区小店设计了一套低成本的迎宾方案：门口一盏灯、一句轻提示、一块可写字的小牌。店主说，客人进门时笑一下，一天的交谈就顺了。</p>
+        </article>
+        <article class="card">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1470509037663-253afd7f0f51?auto=format&fit=crop&w=700&q=80" width="700" height="438" loading="lazy" alt="黄昏时分住宅门口的暖色灯光与植物"></div>
+          <span class="tagline">2026 / 08</span>
+          <h3>为什么我们不做“吓人门铃”</h3>
+          <p>市面上有不少搞怪音效的门铃，但我们在体验测试中发现，惊吓带来的记忆很短。相反，一句温和的招呼更容易被记住，也更适合老人与孩子共同生活的家庭。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 体验者说 -->
+  <section class="block" id="voices" aria-labelledby="voicesTitle">
+    <div class="wrap">
+      <div class="block-head">
+        <span class="kicker">Voices</span>
+        <h2 id="voicesTitle">体验者说：门口的惊喜被谁记住了</h2>
+        <p>以下留言来自真实体验者的分享整理。你可以为喜欢的留言点赞，也可以收藏那些说到你心里的句子。</p>
+      </div>
+      <div class="reviews" id="reviewList">
+        <article class="review">
+          <div class="who">
+            <div class="avatar" aria-hidden="true">林</div>
+            <div><b>林晓</b><span>独居 · 上海</span></div>
+          </div>
+          <div class="stars" aria-label="评分：5 星">★★★★★</div>
+          <p>晚上点外卖时，那句“啊哈~有人来了~啊哈”真的会让人放松一下。以前门铃一响就紧张，现在像有人在门口礼貌地招呼，灯一亮，心里也亮。</p>
+          <div class="review-actions">
+            <button class="mini-btn" data-like>👍 点赞 <b>24</b></button>
+            <button class="mini-btn" data-save>收藏</button>
+          </div>
+        </article>
+        <article class="review">
+          <div class="who">
+            <div class="avatar" aria-hidden="true">周</div>
+            <div><b>周明远</b><span>工作室主理人 · 杭州</span></div>
+          </div>
+          <div class="stars" aria-label="评分：5 星">★★★★★</div>
+          <p>我把迎宾壁灯装在工作室门口，客户一来，灯先亮，提示音后到，整个节奏很舒服。很多人进门第一句就是“你们门口那个声音好可爱”。</p>
+          <div class="review-actions">
+            <button class="mini-btn" data-like>👍 点赞 <b>18</b></button>
+            <button class="mini-btn" data-save>收藏</button>
+          </div>
+        </article>
+        <article class="review">
+          <div class="who">
+            <div class="avatar" aria-hidden="true">陈</div>
+            <div><b>陈阿姨</b><span>三代同堂 · 南京</span></div>
+          </div>
+          <div class="stars" aria-label="评分：5 星">★★★★★</div>
+          <p>家里老人听力不太好，以前敲门常听不见。现在门口有人按下按钮，玄关的灯会亮起来提醒，还能选只亮灯不响铃，午睡时也不吵，特别贴心。</p>
+          <div class="review-actions">
+            <button class="mini-btn" data-like>👍 点赞 <b>31</b></button>
+            <button class="mini-btn" data-save>收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block alt" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="block-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于来客提示音的常见疑问</h2>
+        <p>如果你还在犹豫“啊哈~有人来了~啊哈”适不适合自己家，可以先看看下面这些问题。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq" open>
+          <summary>提示音可以自己更换或录制吗？</summary>
+          <div class="ans">可以的。基础款内置“啊哈~有人来了~啊哈”三段式招呼音，同时开放自定义入口，你可以用手机录制属于家人的一句提醒，长度建议控制在五秒以内，音量会自动做平滑处理，避免刺耳。</div>
+        </details>
+        <details class="faq">
+          <summary>产品必须联网才能使用吗？</summary>
+          <div class="ans">不必须。门铃与灯带的联动在本地完成，不联网也能正常响铃与亮灯。联网只用于扩展功能，比如远程查看门口是否有来访、设置免打扰时段和更新音色包，断网时不会影响基础使用。</div>
+        </details>
+        <details class="faq">
+          <summary>深夜使用会不会吵到邻居？</summary>
+          <div class="ans">我们默认提供夜间模式，来客时以灯光提示为主，声音降到很轻的程度，也可以直接选择仅灯光的静音模式。对于走廊与楼道，建议把提示音留在室内，避免声音外溢到公共区域。</div>
+        </details>
+        <details class="faq">
+          <summary>安装需要打孔吗？</summary>
+          <div class="ans">大多数小物提供磁吸或免钉胶两种固定方式，租房也能使用。壁灯类产品在承重墙面推荐用配套螺丝固定，具体安装步骤会随包装附带图文说明，安装过程通常只需几分钟。</div>
+        </details>
+        <details class="faq">
+          <summary>电池续航和适配设备是怎样的？</summary>
+          <div class="ans">门口按键使用低功耗方案，常规使用下约六到十个月更换一次电池；室内铃体与壁灯为插电或内置电池版本可选。产品兼容常见的智能家居场景联动，也保留纯本地工作的独立模式。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系 / 订阅 -->
+  <section class="block" id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <span class="cta-xing" aria-hidden="true"></span>
+        <h2 id="contactTitle">把你家门口的故事告诉我们</h2>
+        <p>无论是想为新家挑选一套迎宾氛围，还是想投稿一段门口的小插曲，都欢迎留言。我们会在工作日 48 小时内回复，也提供免费的电话沟通，帮你判断哪种提示音更适合家里的作息。</p>
+        <form class="cta-form" id="subscribeForm" novalidate>
+          <label class="sr" for="subEmail">邮箱地址</label>
+          <input id="subEmail" type="email" placeholder="留下邮箱，接收新品与门口故事" required>
+          <button class="btn btn-primary" type="submit">订阅来信</button>
+        </form>
+        <p style="margin-top:1rem;font-size:.86rem;color:#c9d2ff">我们只发送品牌动态与门铃小物的更新，不转发第三方。你也可以先加入“来客场景交换站”，和同样喜欢迎宾氛围的人聊聊。</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>啊哈~有人来了~啊哈</h3>
+        <p>为每一个抵达门口的人，留一声轻快的招呼和一盏不刺眼的灯。我们做提示音小物，也做关于迎宾氛围的日常研究。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#idea">品牌理念</a></li>
+          <li><a href="#products">提示音小物</a></li>
+          <li><a href="#scenes">来客场景</a></li>
+          <li><a href="#news">新鲜动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务支持</h3>
+        <ul>
+          <li><a href="#faq">常见疑问</a></li>
+          <li><a href="#contact">联系我们</a></li>
+          <li><a href="#voices">体验者说</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>加入来客计划</h3>
+        <ul>
+          <li><a href="#contact">投稿门口故事</a></li>
+          <li><a href="#contact">申请体验名额</a></li>
+          <li><a href="#products">查看在售小物</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 啊哈~有人来了~啊哈 · 来客提示音与迎宾氛围品牌</span>
+      <span>页面内容为品牌展示与体验分享，产品参数以实际包装说明为准</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部" title="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<!-- 投稿弹窗 -->
+<div class="modal" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-card">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">投稿你的门口故事</h3>
+    <p>写下一次“有人来了”的瞬间，我们会挑选部分故事放进“来客场景交换站”，并回赠一份迎宾氛围小礼。</p>
+    <form id="storyForm">
+      <div class="field">
+        <label for="storyName">称呼</label>
+        <input id="storyName" type="text" placeholder="怎么称呼你" required>
+      </div>
+      <div class="field">
+        <label for="storyText">故事内容</label>
+        <textarea id="storyText" rows="4" placeholder="比如：傍晚有人按门铃，灯亮起来的那一刻……" required></textarea>
+      </div>
+      <button class="btn btn-primary" type="submit">提交投稿</button>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  if (navToggle && mainNav) {
+    navToggle.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    mainNav.addEventListener('click', function(e){
+      if (e.target && e.target.tagName === 'A' && window.innerWidth <= 860) {
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if (!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 阅读进度 & 回到顶部 */
+  var progress = document.getElementById('progress');
+  var toTop = document.getElementById('toTop');
+  function onScroll(){
+    var h = document.documentElement;
+    var scrolled = h.scrollTop || document.body.scrollTop;
+    var total = (h.scrollHeight - h.clientHeight) || 1;
+    if (progress) progress.style.width = Math.min(100, (scrolled / total) * 100) + '%';
+    if (toTop) toTop.classList.toggle('show', scrolled > 480);
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+  if (toTop) toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id], main [id]'));
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.main-nav a'));
+  var anchorTargets = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function highlightNav(){
+    var pos = window.scrollY + 120;
+    var current = null;
+    anchorTargets.forEach(function(el, i){
+      if (el && el.offsetTop <= pos) current = i;
+    });
+    navLinks.forEach(function(a, i){
+      if (i === current) a.setAttribute('aria-current','true');
+      else a.removeAttribute('aria-current');
+    });
+  }
+  window.addEventListener('scroll', highlightNav, {passive:true});
+  highlightNav();
+
+  /* 产品筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#productGrid .card'));
+  var search = document.getElementById('productSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var q = (search && search.value ? search.value.trim().toLowerCase() : '');
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tag') || '').toLowerCase();
+      var name = (card.getAttribute('data-name') || '').toLowerCase();
+      var text = (card.textContent || '').toLowerCase();
+      var tagOk = (activeTag === '全部') || tags.indexOf(activeTag.toLowerCase()) > -1;
+      var qOk = !q || tags.indexOf(q) > -1 || name.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var show = tagOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if (show) visible++;
+    });
+    if (emptyTip) emptyTip.classList.toggle('show', visible === 0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.getAttribute('data-tag') || '全部';
+      applyFilter();
+    });
+  });
+  if (search) search.addEventListener('input', applyFilter);
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('b');
+      if (!countEl) return;
+      var num = parseInt(countEl.textContent, 10) || 0;
+      if (btn.classList.contains('active')) {
+        btn.classList.remove('active');
+        countEl.textContent = String(Math.max(0, num - 1));
+      } else {
+        btn.classList.add('active');
+        countEl.textContent = String(num + 1);
+        showToast('已为这条留言点赞');
+      }
+    });
+  });
+  document.querySelectorAll('[data-save]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('saved');
+      btn.textContent = on ? '已收藏' : '收藏';
+      btn.textContent = on ? '✓ 已收藏' : '收藏';
+      if (on) showToast('已收藏这条留言');
+    });
+  });
+
+  /* 复制链接 */
+  function copyCurrentLink(){
+    var url = window.location.href;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(function(){ showToast('页面链接已复制，去分享给朋友吧'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); showToast('页面链接已复制'); } catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  }
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subscribeForm');
+  if (subForm) {
+    subForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var email = document.getElementById('subEmail');
+      var v = email ? email.value.trim() : '';
+      if (!/^\S+@\S+\.\S+$/.test(v)) {
+        showToast('请填写一个可用的邮箱地址');
+        if (email) email.focus();
+        return;
+      }
+      subForm.reset();
+      showToast('订阅成功，我们会把门口的新故事寄给你');
+    });
+  }
+
+  /* 投稿弹窗 */
+  var modal = document.getElementById('modalBackdrop');
+  var modalClose = document.getElementById('modalClose');
+  var storyForm = document.getElementById('storyForm');
+  function openModal(){ if (modal) modal.classList.add('open'); }
+  function closeModal(){ if (modal) modal.classList.remove('open'); }
+  document.querySelectorAll('a[href="#contact"]').forEach(function(a){
+    a.addEventListener('click', function(e){
+      if (a.textContent.indexOf('投稿') > -1 || a.textContent.indexOf('申请体验') > -1) {
+        e.preventDefault();
+        openModal();
+      }
+    });
+  });
+  if (modalClose) modalClose.addEventListener('click', closeModal);
+  if (modal) modal.addEventListener('click', function(e){ if (e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape') closeModal(); });
+  if (storyForm) {
+    storyForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var n = document.getElementById('storyName');
+      var t = document.getElementById('storyText');
+      if (!n || !n.value.trim() || !t || !t.value.trim()) {
+        showToast('请把称呼和故事都写完再提交');
+        return;
+      }
+      storyForm.reset();
+      closeModal();
+      showToast('投稿已收到，感谢分享门口的故事');
+    });
+  }
+
+  /* 页面内分享提示（长按/双击标题时） */
+  document.querySelectorAll('#news .card h3').forEach(function(h){
+    h.style.cursor = 'pointer';
+    h.title = '点击复制当前页面链接';
+    h.addEventListener('click', copyCurrentLink);
+  });
+
+  /* JSON-LD 品牌结构化数据 */
+  var ld = {
+    "@context": "https://schema.org",
+    "@type": "Brand",
+    "name": "啊哈~有人来了~啊哈",
+    "description": "啊哈~有人来了~啊哈是一个围绕来客惊喜与迎宾氛围的创意品牌，提供来客提示音、迎宾氛围灯与欢迎牌等门口小物。",
+    "url": "https://www.ahayourenlaile.example/",
+    "slogan": "把每一次敲门都变成小小惊喜",
+    "areaServed": "CN",
+    "sameAs": []
+  };
+  var script = document.createElement('script');
+  script.type = 'application/ld+json';
+  script.textContent = JSON.stringify(ld);
+  document.head.appendChild(script);
+})();
+</script>
+</body>
+</html>
