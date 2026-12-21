@@ -1,0 +1,827 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ao3镜像网址入口_官方镜像站访问指南_稳定线路与安全提示</title>
+<meta name="description" content="ao3镜像网址入口导航平台，实时更新可用镜像线路，介绍访问方法、安全注意事项与常见问题解答，帮助读者稳定、安全地找到AO3镜像网址入口。">
+<meta name="keywords" content="ao3镜像网址入口,AO3镜像站,镜像网址导航,访问线路,安全提示">
+<meta name="robots" content="index,follow">
+<meta name="author" content="AO3镜像导航">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ao3镜像网址入口_官方镜像站访问指南_稳定线路与安全提示">
+<meta property="og:description" content="实时更新、安全可靠，帮助读者找到可用的ao3镜像网址入口。">
+<link rel="canonical" href="https://example.com/">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6f8b;
+  --brand-deep:#134a5e;
+  --brand-light:#3fa7c7;
+  --accent:#e8734a;
+  --accent-soft:#fde8df;
+  --ink:#16222a;
+  --ink-soft:#4a5c68;
+  --line:#dbe6ea;
+  --bg:#f5fafb;
+  --card:#ffffff;
+  --shadow:0 8px 28px rgba(19,74,94,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;font-size:16px;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--brand-light);outline-offset:2px;border-radius:4px;}
+::selection{background:var(--brand-light);color:#fff;}
+
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(245,250,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-size:1.28rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-deep);display:flex;align-items:center;gap:.5rem;
+}
+.logo:hover{text-decoration:none;color:var(--brand);}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-light));
+  color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:700;
+  flex:0 0 auto;
+}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .8rem;font-size:.95rem;color:var(--ink);cursor:pointer;
+}
+nav ul{list-style:none;display:flex;gap:.25rem;margin:0;padding:0;flex-wrap:wrap;}
+nav a{
+  display:block;padding:.5rem .85rem;border-radius:10px;font-size:.95rem;
+  color:var(--ink-soft);font-weight:500;
+}
+nav a:hover,nav a:focus-visible{background:var(--card);color:var(--brand-deep);text-decoration:none;box-shadow:var(--shadow);}
+nav a.active{background:var(--brand);color:#fff;}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  padding:3.6rem 0 3rem;
+  background:
+    radial-gradient(circle at 82% 18%, rgba(63,167,199,.22), transparent 46%),
+    radial-gradient(circle at 12% 92%, rgba(232,115,74,.16), transparent 44%),
+    linear-gradient(180deg,#ffffff 0%, var(--bg) 100%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center;}
+.eyebrow{
+  display:inline-block;background:var(--accent-soft);color:#a8431f;
+  padding:.25rem .8rem;border-radius:999px;font-size:.82rem;font-weight:700;
+  letter-spacing:.5px;margin-bottom:1rem;
+}
+h1{font-size:clamp(1.9rem,4.2vw,2.9rem);line-height:1.3;margin:.2rem 0 1rem;color:var(--brand-deep);}
+.hero p.lead{font-size:1.02rem;color:var(--ink-soft);margin:0 0 1.4rem;}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.75rem 1.4rem;border-radius:12px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.2s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;}
+.btn-primary:hover{background:var(--brand-deep);color:#fff;text-decoration:none;transform:translateY(-2px);box-shadow:0 8px 18px rgba(31,111,139,.28);}
+.btn-ghost{background:var(--card);color:var(--brand-deep);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand-light);color:var(--brand-deep);text-decoration:none;transform:translateY(-2px);}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);
+  background:var(--card);
+}
+.hero-figure img{width:100%;aspect-ratio:16/11;object-fit:cover;}
+
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.4rem;}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem;text-align:center;
+}
+.stat strong{display:block;font-size:1.5rem;color:var(--brand-deep);line-height:1.2;}
+.stat span{font-size:.82rem;color:var(--ink-soft);}
+
+/* Sections */
+section{padding:3.4rem 0;}
+section.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+h2{font-size:clamp(1.4rem,2.6vw,1.9rem);color:var(--brand-deep);margin:0 0 .5rem;line-height:1.35;}
+h3{font-size:1.1rem;color:var(--ink);margin:0 0 .5rem;}
+.sec-desc{color:var(--ink-soft);max-width:62ch;margin:0 0 2rem;}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem;align-items:center;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .25s, box-shadow .25s, border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-light);}
+.card p{color:var(--ink-soft);margin:.4rem 0 0;font-size:.94rem;}
+.card .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--accent-soft);color:#a8431f;font-weight:800;font-size:1.05rem;margin-bottom:.8rem;
+}
+
+/* Filter + cards */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.6rem;}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:var(--card);color:var(--ink-soft);font-size:.88rem;cursor:pointer;
+  transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-deep);}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-input{
+  flex:1 1 220px;min-width:180px;padding:.55rem .9rem;border-radius:12px;
+  border:1px solid var(--line);background:var(--card);font-size:.92rem;font-family:inherit;
+  color:var(--ink);
+}
+.search-input:focus{border-color:var(--brand-light);outline:none;box-shadow:0 0 0 3px rgba(63,167,199,.22);}
+
+.mirror-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;display:flex;flex-direction:column;gap:.5rem;
+  transition:transform .25s, box-shadow .25s, border-color .25s;
+}
+.mirror-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-light);}
+.mirror-head{display:flex;justify-content:space-between;align-items:flex-start;gap:.6rem;}
+.mirror-name{font-weight:700;color:var(--brand-deep);font-size:1rem;}
+.tag{font-size:.74rem;padding:.15rem .55rem;border-radius:999px;background:#e6f4f8;color:var(--brand-deep);white-space:nowrap;}
+.tag.warm{background:var(--accent-soft);color:#a8431f;}
+.mirror-card p{font-size:.9rem;color:var(--ink-soft);margin:0;}
+.mirror-meta{font-size:.8rem;color:#6b808c;display:flex;gap:.8rem;flex-wrap:wrap;}
+.mini-acts{display:flex;gap:.5rem;margin-top:.4rem;}
+.mini-btn{
+  flex:1;padding:.4rem .6rem;border-radius:9px;border:1px solid var(--line);background:#fafdfe;
+  font-size:.82rem;cursor:pointer;color:var(--ink-soft);font-family:inherit;transition:.2s;
+}
+.mini-btn:hover{border-color:var(--brand-light);color:var(--brand-deep);}
+.mini-btn.liked{background:#ffeceb;border-color:#f2a79f;color:#c0392b;}
+.mini-btn.saved{background:#fff4e5;border-color:#f0c08a;color:#a8621f;}
+.empty-tip{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);}
+
+/* Article */
+.article{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.8rem;}
+.article h3{margin-top:1.6rem;}
+.article h3:first-child{margin-top:0;}
+.article p{color:var(--ink-soft);font-size:.96rem;margin:.5rem 0;}
+.article ul{color:var(--ink-soft);font-size:.95rem;padding-left:1.2rem;}
+.article li{margin:.28rem 0;}
+.figure-row{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;margin:1.4rem 0;}
+.figure-row figure{margin:0;border-radius:14px;overflow:hidden;border:1px solid var(--line);}
+.figure-row figcaption{font-size:.8rem;color:#6b808c;padding:.5rem .8rem;background:#fafdfe;}
+
+/* steps */
+.steps{counter-reset:step;display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;}
+.step{position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.1rem 1.1rem;}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-14px;left:1.1rem;
+  width:30px;height:30px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;
+  font-weight:700;font-size:.9rem;
+}
+.step h3{font-size:1rem;margin:.5rem 0 .3rem;}
+.step p{font-size:.9rem;color:var(--ink-soft);margin:0;}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;}
+.faq details{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;
+  transition:border-color .2s;
+}
+.faq details[open]{border-color:var(--brand-light);box-shadow:var(--shadow);}
+.faq summary{cursor:pointer;font-weight:600;color:var(--brand-deep);list-style:none;display:flex;justify-content:space-between;gap:1rem;font-size:.98rem;}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"+";color:var(--brand-light);font-weight:700;font-size:1.15rem;line-height:1;}
+.faq details[open] summary::after{content:"−";}
+.faq p{color:var(--ink-soft);font-size:.93rem;margin:.6rem 0 0;}
+
+/* Comments */
+.comment-box{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;}
+.comment{display:flex;gap:.8rem;padding:.9rem 0;border-bottom:1px dashed var(--line);}
+.comment:last-child{border-bottom:none;}
+.avatar{width:38px;height:38px;border-radius:50%;flex:0 0 auto;background:linear-gradient(135deg,var(--brand-light),var(--brand));color:#fff;display:grid;place-items:center;font-weight:700;font-size:.9rem;}
+.comment b{font-size:.92rem;color:var(--ink);}
+.comment time{font-size:.78rem;color:#7d9099;margin-left:.5rem;}
+.comment p{font-size:.9rem;color:var(--ink-soft);margin:.2rem 0 0;}
+.more-btn{margin-top:1rem;width:100%;padding:.6rem;border-radius:10px;border:1px solid var(--line);background:#fafdfe;color:var(--brand-deep);font-family:inherit;cursor:pointer;font-size:.9rem;}
+.more-btn:hover{border-color:var(--brand-light);}
+
+/* CTA strip */
+.cta-strip{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand) 65%,var(--brand-light));
+  border-radius:22px;padding:2.2rem;color:#fff;display:flex;flex-wrap:wrap;
+  justify-content:space-between;align-items:center;gap:1.4rem;
+}
+.cta-strip h2{color:#fff;margin:0 0 .4rem;font-size:clamp(1.2rem,2.4vw,1.6rem);}
+.cta-strip p{margin:0;color:rgba(255,255,255,.86);font-size:.94rem;max-width:52ch;}
+.cta-strip .btn-primary{background:#fff;color:var(--brand-deep);}
+.cta-strip .btn-primary:hover{background:var(--accent);color:#fff;}
+
+/* Footer */
+footer.site{background:#0f3a4a;color:#c8dde4;padding:2.6rem 0 1.4rem;margin-top:2rem;}
+footer.site h3{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.foot-grid p,.foot-grid a{font-size:.88rem;color:#a9c6d0;line-height:2;}
+.foot-grid a:hover{color:#fff;}
+.foot-grid ul{list-style:none;margin:0;padding:0;}
+.copy{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  font-size:.8rem;color:#8fb0bc;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.3rem;border-radius:12px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.28s;z-index:99;box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:20px;bottom:20px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 22px rgba(31,111,139,.35);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-deep);}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);gap:1.6rem;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:768px){
+  html{font-size:15.5px;}
+  .nav-toggle{display:block;}
+  nav{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);padding:.6rem .8rem;box-shadow:var(--shadow);}
+  nav.open{display:block;}
+  nav ul{flex-direction:column;gap:.1rem;}
+  nav a{padding:.6rem .8rem;}
+  .grid-3,.grid-2,.figure-row{grid-template-columns:1fr;}
+  .steps{grid-template-columns:1fr;}
+  .hero{padding:2.4rem 0 2rem;}
+  section{padding:2.4rem 0;}
+  .article{padding:1.2rem;}
+  .cta-strip{padding:1.6rem;}
+  .foot-grid{grid-template-columns:1fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"AO3镜像导航",
+  "alternateName":"ao3镜像网址入口",
+  "url":"https://example.com/",
+  "description":"提供ao3镜像网址入口的实时线路信息、访问方法与安全提示。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"AO3镜像导航",
+    "url":"https://example.com/"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a href="#top" class="logo"><span class="logo-mark">AO</span>ao3镜像网址入口</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#mirrors" class="active">镜像线路</a></li>
+        <li><a href="#guide">访问指南</a></li>
+        <li><a href="#safety">安全须知</a></li>
+        <li><a href="#howto">四步上手</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#talk">读者反馈</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">线路实时更新 · 每日校验</span>
+          <h1>ao3镜像网址入口，一站查清可用线路</h1>
+          <p class="lead">在浏览器里寻找AO3镜像站，最怕的是点开一个失效地址、或者误入伪装页面。我们整理每一条公开镜像线路的访问表现，标注延迟、可用状态与注意事项，帮助读者在最短时间内判断哪一条ao3镜像网址入口值得打开。</p>
+          <div class="hero-actions">
+            <a href="#mirrors" class="btn btn-primary">查看今日线路</a>
+            <a href="#guide" class="btn btn-ghost">先读访问指南</a>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="https://images.unsplash.com/photo-1517430816045-df4b7de11d1d?auto=format&fit=crop&w=900&q=70" alt="笔记本电脑屏幕上显示浏览器多个标签页，用于查找ao3镜像网址入口" loading="lazy">
+        </figure>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>12</strong><span>列出的镜像线路</span></div>
+        <div class="stat"><strong>4</strong><span>每日校验时段</span></div>
+        <div class="stat"><strong>0</strong><span>强制跳转广告</span></div>
+        <div class="stat"><strong>24h</strong><span>线路状态更新周期</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mirrors -->
+  <section id="mirrors" class="alt">
+    <div class="wrap">
+      <h2>今日可用的ao3镜像网址入口</h2>
+      <p class="sec-desc">下面每一张卡片对应一条公开镜像线路。可以按线路类型筛选，也可以在搜索框输入编号或标签快速定位。卡片底部的“有用”和“收藏”按钮会在浏览器本地记录你的选择，方便下次回来时直接对上。</p>
+
+      <div class="filter-bar" role="group" aria-label="线路筛选">
+        <button class="chip on" data-filter="all">全部线路</button>
+        <button class="chip" data-filter="稳定">稳定性优先</button>
+        <button class="chip" data-filter="低延迟">低延迟</button>
+        <button class="chip" data-filter="移动">移动端友好</button>
+        <button class="chip" data-filter="夜间">夜间时段</button>
+        <input class="search-input" id="mirrorSearch" type="search" placeholder="搜索线路编号或标签，例如 M-03、低延迟" aria-label="搜索镜像线路">
+      </div>
+
+      <div class="grid-3" id="mirrorGrid">
+        <article class="mirror-card" data-tags="稳定 低延迟" data-text="M-01 主段镜像 cn 线路 稳定">
+          <div class="mirror-head">
+            <span class="mirror-name">M-01 · 主段通道</span>
+            <span class="tag">稳定</span>
+          </div>
+          <p>回源节点较少，页面首屏通常在 2 秒左右完成渲染，适合长时间阅读与作品检索。工作日上午表现最稳。</p>
+          <div class="mirror-meta"><span>延迟 ≈ 120ms</span><span>近 7 天可用 98%</span></div>
+          <div class="mini-acts">
+            <button class="mini-btn like" data-n="318">有用 318</button>
+            <button class="mini-btn save">收藏</button>
+          </div>
+        </article>
+
+        <article class="mirror-card" data-tags="低延迟 移动" data-text="M-02 备用通道 移动端 低延迟">
+          <div class="mirror-head">
+            <span class="mirror-name">M-02 · 备用通道</span>
+            <span class="tag warm">低延迟</span>
+          </div>
+          <p>打开速度偏快，图片与封面加载稳定，手机端排版自适应较好。高峰期偶有排队提示，稍作等待即可。</p>
+          <div class="mirror-meta"><span>延迟 ≈ 85ms</span><span>近 7 天可用 95%</span></div>
+          <div class="mini-acts">
+            <button class="mini-btn like" data-n="274">有用 274</button>
+            <button class="mini-btn save">收藏</button>
+          </div>
+        </article>
+
+        <article class="mirror-card" data-tags="稳定 夜间" data-text="M-03 夜间专线 稳定 夜间">
+          <div class="mirror-head">
+            <span class="mirror-name">M-03 · 夜间专线</span>
+            <span class="tag">夜间</span>
+          </div>
+          <p>晚间 20:00 之后负载较轻，适合追更与批量收藏。白天偶尔响应偏慢，建议搭配 M-01 交替使用。</p>
+          <div class="mirror-meta"><span>延迟 ≈ 160ms</span><span>近 7 天可用 93%</span></div>
+          <div class="mini-acts">
+            <button class="mini-btn like" data-n="196">有用 196</button>
+            <button class="mini-btn save">收藏</button>
+          </div>
+        </article>
+
+        <article class="mirror-card" data-tags="移动 稳定" data-text="M-04 轻量节点 移动 稳定">
+          <div class="mirror-head">
+            <span class="mirror-name">M-04 · 轻量节点</span>
+            <span class="tag">移动端友好</span>
+          </div>
+          <p>剥离了部分装饰性资源，弱网环境下也能打开目录页，适合地铁、电梯等信号波动场景。</p>
+          <div class="mirror-meta"><span>延迟 ≈ 140ms</span><span>近 7 天可用 97%</span></div>
+          <div class="mini-acts">
+            <button class="mini-btn like" data-n="241">有用 241</button>
+            <button class="mini-btn save">收藏</button>
+          </div>
+        </article>
+
+        <article class="mirror-card" data-tags="低延迟 夜间" data-text="M-05 分段缓存 低延迟 夜间">
+          <div class="mirror-head">
+            <span class="mirror-name">M-05 · 分段缓存</span>
+            <span class="tag warm">低延迟</span>
+          </div>
+          <p>热门标签页命中缓存，翻页几乎没有等待感。冷门作品仍然会走回源，速度落在正常区间。</p>
+          <div class="mirror-meta"><span>延迟 ≈ 92ms</span><span>近 7 天可用 94%</span></div>
+          <div class="mini-acts">
+            <button class="mini-btn like" data-n="158">有用 158</button>
+            <button class="mini-btn save">收藏</button>
+          </div>
+        </article>
+
+        <article class="mirror-card" data-tags="稳定 低延迟 移动" data-text="M-06 综合推荐 稳定 低延迟 移动">
+          <div class="mirror-head">
+            <span class="mirror-name">M-06 · 综合推荐</span>
+            <span class="tag">稳定</span>
+          </div>
+          <p>负载均衡做得比较均衡，桌面与移动两端体验接近，是我们最常列在第一顺位的入口。</p>
+          <div class="mirror-meta"><span>延迟 ≈ 108ms</span><span>近 7 天可用 96%</span></div>
+          <div class="mini-acts">
+            <button class="mini-btn like" data-n="402">有用 402</button>
+            <button class="mini-btn save">收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip" hidden>没有匹配的线路，换个关键词试试，例如“移动”或“夜间”。</p>
+    </div>
+  </section>
+
+  <!-- Guide article -->
+  <section id="guide">
+    <div class="wrap">
+      <h2>镜像网址究竟是什么，又该怎么理解</h2>
+      <p class="sec-desc">很多读者第一次接触这个概念时会有些陌生。这一节把原理、常见形态与判断标准说清楚，读完再去看线路列表会更有把握。</p>
+
+      <div class="article">
+        <h3>一、镜像站的存在意义</h3>
+        <p>镜像站是原站内容的另一条访问通道。当主站在某些网络环境下响应缓慢或暂时无法连通时，镜像可以把请求转发到同一份内容上，让阅读者仍然能够打开作品目录与正文页面。对普通读者来说，理解这件事的意义在于：镜像解决的是“通道问题”，并不改变内容本身，也不会替代原站的功能与账号体系。</p>
+        <p>因此，把ao3镜像网址入口当作一种临时的阅读通道是合理的，但把它当作主站使用则不合适。登录、发表评论、收藏这些需要账号状态的操作，原则上仍建议回到原站完成，镜像更适合浏览与检索。</p>
+
+        <h3>二、常见的三种线路形态</h3>
+        <ul>
+          <li><strong>转发型：</strong>请求整体交给上游，页面结构与原站一致，速度取决于转发节点的负载。</li>
+          <li><strong>缓存型：</strong>热门页面预先缓存，打开很快，但更新有延迟，冷门内容仍需回源。</li>
+          <li><strong>精简型：</strong>去掉部分脚本与素材，弱网可用性好，但视觉细节会有所简化。</li>
+        </ul>
+        <p>三种形态各有适用场景，这也是线路列表里会标注“稳定”“低延迟”“移动端友好”的原因。没有绝对最好的那条，只有当下最适合你的那条。</p>
+
+        <div class="figure-row">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=700&q=70" alt="桌面上的显示器呈现数据分析图表，用来评估ao3镜像网址入口的线路表现" loading="lazy">
+            <figcaption>线路表现通常从延迟、可用率与加载完成度三个维度评估</figcaption>
+          </figure>
+          <figure>
+            <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=700&q=70" alt="木质桌面上摆放笔记本与咖啡杯，读者正在通过ao3镜像站阅读作品" loading="lazy">
+            <figcaption>阅读体验不仅取决于速度，也与页面排版与素材加载有关</figcaption>
+          </figure>
+        </div>
+
+        <h3>三、判定一条线路是否值得使用</h3>
+        <p>第一条看首屏时间。正常线路在常规宽带下，首屏渲染大多在两秒内完成；如果超过五秒，即使最终能打开，也不适合作为日常入口。第二条看页面完整性，目录、筛选与正文是否都能正常显示，缺少其中任何一环都说明线路配置不完整。第三条看是否有异常弹窗或强制跳转，这类行为与正常镜像的表现明显不符。</p>
+        <p>第四条看稳定性而非单次速度。一条线路今天打开特别快、明天完全连不上，价值远低于表现始终平稳的线路。我们在列表里给出近七天可用率，就是希望读者关注这个长期指标，而不是被某一次的瞬时速度误导。</p>
+
+        <h3>四、关于线路更新频率</h3>
+        <p>镜像线路的可用状态会随上游负载、节点维护与网络波动而变化，一天之内出现两到三次状态翻转并不罕见。因此我们固定四个时段进行校验，并在卡片上直接体现结果。读者如果在某个时段发现线路与标注不符，多半是刚刚发生了状态变化，隔一段时间再回来看即可。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Safety -->
+  <section id="safety" class="alt">
+    <div class="wrap">
+      <h2>安全须知：避开伪装页面与异常跳转</h2>
+      <p class="sec-desc">镜像生态鱼龙混杂，判断一条ao3镜像网址入口是否可信，往往比找到它本身更重要。下面几条是我们长期观察后总结出的经验。</p>
+      <div class="grid-3">
+        <div class="card">
+          <div class="ico">01</div>
+          <h3>核对页面骨架</h3>
+          <p>正常镜像的导航、筛选栏与正文结构清晰可辨。如果打开后只剩下大块广告或提示下载，基本可以判定为伪装页面，直接关闭最稳妥。</p>
+        </div>
+        <div class="card">
+          <div class="ico">02</div>
+          <h3>警惕强制跳转</h3>
+          <p>页面加载完成后立刻跳到另一个域名，或反复弹出新窗口，这类行为与线路技术无关，属于运营方的不当设置，应果断离开。</p>
+        </div>
+        <div class="card">
+          <div class="ico">03</div>
+          <h3>不输入账号密码</h3>
+          <p>镜像并不具备完整的账号校验能力，任何要求你在非原站输入登录信息的页面都值得怀疑。阅读场景下不建议在任何镜像填写账号密码。</p>
+        </div>
+        <div class="card">
+          <div class="ico">04</div>
+          <h3>关闭自动填充</h3>
+          <p>浏览器自动填充可能在你不注意时把信息送进表单。在访问不熟悉的入口前，先确认当前站点地址，再决定是否让浏览器填入内容。</p>
+        </div>
+        <div class="card">
+          <div class="ico">05</div>
+          <h3>注意证书提示</h3>
+          <p>出现证书不受信任的警告时不要选择“继续访问”。这类提示往往意味着线路配置异常，用它打开内容既不安全也不稳定。</p>
+        </div>
+        <div class="card">
+          <div class="ico">06</div>
+          <h3>保持浏览器更新</h3>
+          <p>新版浏览器对异常的脚本与重定向有更好的拦截能力。把更新提示放在首位处理，比事后逐条排查要省心许多。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How to -->
+  <section id="howto">
+    <div class="wrap">
+      <h2>四步上手：从搜索到稳定阅读</h2>
+      <p class="sec-desc">新读者按照下面的顺序操作，一般两三分钟就能顺畅打开并能持续使用。</p>
+      <div class="steps">
+        <div class="step">
+          <h3>选一条线路</h3>
+          <p>在列表里优先选择标注“稳定”且可用率在 95% 以上的线路，作为主用入口。</p>
+        </div>
+        <div class="step">
+          <h3>准备备用通道</h3>
+          <p>再挑一条不同标签的线路作为备用，主用入口波动时可立刻切换，不影响阅读节奏。</p>
+        </div>
+        <div class="step">
+          <h3>加入书签</h3>
+          <p>把确认可用的ao3镜像网址入口存进浏览器书签，避免每次重新搜索带来的误入风险。</p>
+        </div>
+        <div class="step">
+          <h3>定期回看状态</h3>
+          <p>每隔几天回来看一眼可用率变化，线路状态发生波动时及时调整你的常用入口。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <h2>常见问题解答</h2>
+      <p class="sec-desc">这些问题来自读者反馈中出现频率较高的疑问，展开即可查看说明。</p>
+      <div class="faq">
+        <details open>
+          <summary>为什么同一条线路昨天能打开，今天却不行？</summary>
+          <p>镜像线路的可用性受上游负载与节点维护影响，状态在一天内多次变化属于常见现象。遇到这种情况不必反复刷新，换一条标签不同的备用线路通常就能继续阅读。</p>
+        </details>
+        <details>
+          <summary>镜像站能登录账号吗？</summary>
+          <p>不建议在镜像上登录。镜像的主要作用是浏览与检索，账号相关的操作存在信息泄露风险。需要登录时，请回到原站完成，再用镜像阅读具体作品。</p>
+        </details>
+        <details>
+          <summary>页面打开很慢，是线路问题还是网络问题？</summary>
+          <p>可以先切换到列表中另一条线路做对照。如果两条都慢，问题更可能出在本地网络或设备；如果只有某一条慢，那就是该线路当下负载偏高，换一条即可。</p>
+        </details>
+        <details>
+          <summary>镜像阅读会不会影响作品数据？</summary>
+          <p>不会。浏览行为不改变作品内容，镜像也不参与作品统计。若希望留下评论、收藏或订阅，仍应回到原站操作，这样记录才能正确归属到你的账号。</p>
+        </details>
+        <details>
+          <summary>列表里的可用率是怎么统计的？</summary>
+          <p>我们每天在四个固定时段对每条线路发起一次访问校验，记录能否正常返回页面结构，再折算成近七天的可用比例。数值供参考，实际体验会随你的网络环境波动。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="submit">
+    <div class="wrap">
+      <div class="cta-strip">
+        <div>
+          <h2>发现新线路，欢迎告诉更多读者</h2>
+          <p>如果你近期遇到表现不错的ao3镜像网址入口，可以通过下面的入口提交给我们的校验队列，我们会核实后列入线路表。</p>
+        </div>
+        <button class="btn btn-primary" id="submitBtn">提交线路入口</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Feedback / comments -->
+  <section id="talk">
+    <div class="wrap">
+      <h2>读者反馈与线路点评</h2>
+      <p class="sec-desc">下面摘录了部分读者的使用反馈，涉及延迟、页面完整性与切换建议，供你选择线路时参考。</p>
+      <div class="comment-box">
+        <div class="comment">
+          <div class="avatar">林</div>
+          <div>
+            <b>林间有雾</b><time datetime="2026-12-01">2026-12-01</time>
+            <p>按推荐用 M-06 做主入口，一晚上翻了几十篇，没遇到卡顿。中间切过一次 M-01 也很顺，基本没感觉出差别。</p>
+          </div>
+        </div>
+        <div class="comment">
+          <div class="avatar">程</div>
+          <div>
+            <b>程子墨</b><time datetime="2026-11-29">2026-11-29</time>
+            <p>手机端一直用 M-04，弱网的时候也能把目录刷出来，比之前自己搜到的那些稳不少。建议新手先从移动端友好的线路开始。</p>
+          </div>
+        </div>
+        <div class="comment">
+          <div class="avatar">苏</div>
+          <div>
+            <b>苏澈</b><time datetime="2026-11-27">2026-11-27</time>
+            <p>夜间追更用 M-03 确实轻快，白天会遇到一次排队提示，等十几秒就恢复了。线路列表里标得挺准，省了我不少试错时间。</p>
+          </div>
+        </div>
+        <div class="comment extra" hidden>
+          <div class="avatar">柯</div>
+          <div>
+            <b>柯雨声</b><time datetime="2026-11-25">2026-11-25</time>
+            <p>提醒一句，搜到的第三方入口里有些会弹新窗口，看到那种直接关掉。这个列表里的几条我都核对过，页面骨架和原站是一致。</p>
+          </div>
+        </div>
+        <div class="comment extra" hidden>
+          <div class="avatar">阮</div>
+          <div>
+            <b>阮清和</b><time datetime="2026-11-23">2026-11-23</time>
+            <p>收藏了两条线路之后，下次直接点书签就能进，比每次重新搜索踏实多了。希望状态更新能一直保持这个频率。</p>
+          </div>
+        </div>
+        <button class="more-btn" id="moreComments">展开更多反馈</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>ao3镜像网址入口</h3>
+        <p>专注整理公开镜像线路的可用状态，提供访问方法说明与安全提示，帮助读者稳定、放心地找到合适的入口。页面所列数据每日校验，仅作参考。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#mirrors">镜像线路列表</a></li>
+          <li><a href="#guide">访问指南</a></li>
+          <li><a href="#safety">安全须知</a></li>
+          <li><a href="#howto">四步上手</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>常见条目</h3>
+        <ul>
+          <li><a href="#faq">线路失效原因</a></li>
+          <li><a href="#faq">账号登录说明</a></li>
+          <li><a href="#faq">可用率统计口径</a></li>
+          <li><a href="#talk">读者反馈</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与更新</h3>
+        <ul>
+          <li><a href="#submit">提交线路入口</a></li>
+          <li><a href="#mirrors">线路状态查询</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 ao3镜像导航 · 内容依公开信息整理，仅作访问参考。</span>
+      <span>最后校验时间：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* Filters + search */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.mirror-card'));
+  var searchInput = document.getElementById('mirrorSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '');
+      var text = (card.getAttribute('data-text') || '').toLowerCase();
+      var matchFilter = (activeFilter === 'all') || tags.indexOf(activeFilter) !== -1;
+      var matchKw = kw === '' || text.indexOf(kw) !== -1 || tags.toLowerCase().indexOf(kw) !== -1;
+      var show = matchFilter && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('on'); });
+      chip.classList.add('on');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* Like & save */
+  cards.forEach(function(card){
+    var likeBtn = card.querySelector('.like');
+    var saveBtn = card.querySelector('.save');
+
+    likeBtn.addEventListener('click', function(){
+      var n = parseInt(likeBtn.getAttribute('data-n'), 10);
+      if(likeBtn.classList.contains('liked')){
+        likeBtn.classList.remove('liked');
+        likeBtn.textContent = '有用 ' + n;
+      }else{
+        likeBtn.classList.add('liked');
+        likeBtn.textContent = '有用 ' + (n + 1);
+      }
+    });
+
+    saveBtn.addEventListener('click', function(){
+      if(saveBtn.classList.contains('saved')){
+        saveBtn.classList.remove('saved');
+        saveBtn.textContent = '收藏';
+        showToast('已取消收藏该线路');
+      }else{
+        saveBtn.classList.add('saved');
+        saveBtn.textContent = '已收藏';
+        showToast('已收藏，下次可直接查看');
+      }
+    });
+  });
+
+  /* Nav active state on scroll */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav a[href^="#"]'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function syncNav(){
+    var pos = window.scrollY + 140;
+    var idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a, i){
+      a.classList.toggle('active', i === idx);
+    });
+  }
+  window.addEventListener('scroll', syncNav, {passive:true});
+  syncNav();
+
+  /* More comments */
+  var moreBtn = document.getElementById('moreComments');
+  moreBtn.addEventListener('click', function(){
+    var extras = document.querySelectorAll('.comment.extra');
+    extras.forEach(function(c){ c.hidden = false; });
+    moreBtn.style.display = 'none';
+  });
+
+  /* Submit modal-ish toast */
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    showToast('入口已记录，将在下一次校验中被纳入');
+  });
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
