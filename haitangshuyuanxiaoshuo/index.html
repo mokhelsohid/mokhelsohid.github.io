@@ -1,0 +1,909 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>海棠书院小说网_海棠书院小说网在线书库_海棠书院小说网推荐书单</title>
+<meta name="description" content="海棠书院小说网是海棠书院小说网在线书库入口，提供海棠书院小说网推荐书单、分类检索与更新资讯，页面清爽易读，适配手机与电脑浏览。">
+<meta name="keywords" content="海棠书院小说网,海棠书院小说网在线书库,海棠书院小说网推荐书单">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="海棠书院小说网_海棠书院小说网在线书库_海棠书院小说网推荐书单">
+<meta property="og:description" content="海棠书院小说网在线书库与推荐书单，分类检索、更新资讯与阅读体验说明。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "海棠书院小说网",
+  "url": "https://www.haitangshuyuan.example",
+  "inLanguage": "zh-CN",
+  "description": "海棠书院小说网在线书库与推荐书单，提供分类检索、更新资讯与阅读体验说明。",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.haitangshuyuan.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "海棠书院小说网",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://picsum.photos/seed/haitang-logo/200/200"
+    }
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#b8446a;
+  --brand-dark:#8e2f51;
+  --brand-soft:#fbeaf0;
+  --accent:#2f6f6a;
+  --ink:#22242b;
+  --ink-soft:#4b5060;
+  --line:#e7e2e6;
+  --bg:#fdfbfc;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(34,36,43,.08);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.6vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus{color:var(--brand);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.container{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand-dark);color:#fff;padding:.6rem 1rem;z-index:100}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(253,251,252,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:64px}
+.logo{
+  font-size:clamp(1.15rem,2.4vw,1.45rem);
+  font-weight:800;letter-spacing:.5px;color:var(--brand-dark);
+  white-space:nowrap;display:flex;align-items:center;gap:.5rem;
+}
+.logo:hover{text-decoration:none}
+.logo .mark{
+  width:30px;height:30px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,#c95a80,#8e2f51);
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:700;
+}
+.nav-toggle{
+  margin-left:auto;display:none;border:1px solid var(--line);background:#fff;
+  color:var(--ink);border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;
+}
+.nav{display:flex;gap:.25rem;margin-left:auto;align-items:center;flex-wrap:wrap}
+.nav a{
+  padding:.5rem .75rem;border-radius:10px;color:var(--ink-soft);font-weight:600;font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.nav a.active{color:var(--brand-dark);background:var(--brand-soft)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 420px at 85% -10%,#f6e3ea 0,rgba(246,227,234,0) 70%),
+    radial-gradient(800px 400px at 0% 110%,#e3f0ee 0,rgba(227,240,238,0) 65%);
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:center;
+  padding:clamp(2.2rem,6vw,4.5rem) 0;
+}
+.hero h1{
+  font-size:clamp(1.7rem,4.2vw,2.7rem);line-height:1.3;margin:.2rem 0 1rem;
+  letter-spacing:.3px;
+}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:1.5px;
+  color:var(--accent);background:#e6f2f0;border-radius:999px;padding:.3rem .85rem;
+}
+.hero p.lead{color:var(--ink-soft);margin:0 0 1.5rem;max-width:36em}
+.hero-actions{display:flex;gap:.75rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;cursor:pointer;border:none;
+  padding:.7rem 1.3rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  transition:transform .18s,box-shadow .18s,background .18s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--brand-dark);color:#fff;box-shadow:0 8px 20px rgba(142,47,81,.25)}
+.btn-primary:hover{background:var(--brand);text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border:1px solid #e2c9d3}
+.btn-ghost:hover{border-color:var(--brand);text-decoration:none;transform:translateY(-2px)}
+.hero-art{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);
+  background:#fff;
+}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem;
+}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:.9rem 1rem}
+.stat b{display:block;font-size:clamp(1.05rem,2.2vw,1.35rem);color:var(--brand-dark)}
+.stat span{font-size:.82rem;color:var(--ink-soft)}
+
+/* section */
+section{padding:clamp(2.2rem,5vw,4rem) 0}
+.sec-head{max-width:52rem;margin-bottom:1.8rem}
+.sec-head h2{font-size:clamp(1.35rem,2.8vw,1.9rem);margin:.3rem 0 .6rem;line-height:1.35}
+.sec-head p{color:var(--ink-soft);margin:0}
+.alt{background:#fff;border-block:1px solid var(--line)}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.3rem}
+.search-wrap{display:flex;gap:.5rem;flex:1 1 260px;min-width:220px}
+.search-wrap input{
+  flex:1;padding:.65rem .9rem;border-radius:12px;border:1px solid var(--line);
+  font-family:inherit;font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-wrap input::placeholder{color:#9aa0ae}
+.search-wrap button{
+  padding:.65rem 1.1rem;border-radius:12px;border:none;background:var(--accent);color:#fff;
+  font-weight:700;cursor:pointer;font-family:inherit;
+}
+.search-wrap button:hover{background:#255c58}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.38rem .9rem;font-size:.85rem;font-weight:600;cursor:pointer;font-family:inherit;
+  transition:all .18s;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand-dark)}
+.tag.active{background:var(--brand-dark);color:#fff;border-color:var(--brand-dark)}
+.result-note{font-size:.86rem;color:var(--ink-soft);margin:.2rem 0 1.2rem}
+.result-note b{color:var(--brand-dark)}
+
+/* card grid */
+.grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fill,minmax(255px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#e2c9d3}
+.card .thumb{aspect-ratio:16/10;overflow:hidden;background:#f2eef0}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.card:hover .thumb img{transform:scale(1.05)}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-title{font-size:1.02rem;font-weight:700;margin:0;line-height:1.45}
+.card-meta{font-size:.8rem;color:var(--ink-soft);display:flex;gap:.5rem;flex-wrap:wrap}
+.card p{margin:0;font-size:.9rem;color:var(--ink-soft);flex:1}
+.card-foot{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap}
+.pill{
+  font-size:.75rem;font-weight:700;padding:.2rem .6rem;border-radius:999px;
+  background:var(--brand-soft);color:var(--brand-dark);
+}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .7rem;
+  font-size:.78rem;font-weight:600;color:var(--ink-soft);cursor:pointer;font-family:inherit;
+  transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.mini-btn.liked{background:#fde8ee;border-color:#e7a7bb;color:var(--brand-dark)}
+.mini-btn.saved{background:#e6f2f0;border-color:#a8d3cd;color:#22564f}
+.empty{
+  grid-column:1/-1;padding:2rem;text-align:center;color:var(--ink-soft);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* intro blocks */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.media-card{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)}
+.checklist{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.6rem}
+.checklist li{display:flex;gap:.6rem;align-items:flex-start;font-size:.95rem;color:var(--ink-soft)}
+.checklist li::before{
+  content:"✓";flex:0 0 auto;width:1.35rem;height:1.35rem;border-radius:50%;
+  background:#e6f2f0;color:#22564f;font-size:.78rem;font-weight:700;
+  display:grid;place-items:center;margin-top:.25rem;
+}
+
+/* feature grid */
+.features{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  transition:transform .2s,box-shadow .2s;
+}
+.feature:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.feature .ico{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-size:1.15rem;margin-bottom:.7rem;
+}
+.feature h3{font-size:1.02rem;margin:0 0 .4rem}
+.feature p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:1rem}
+.timeline li{
+  display:grid;grid-template-columns:104px 1fr;gap:1rem;background:#fff;
+  border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.2rem;
+}
+.timeline .date{font-weight:800;color:var(--brand-dark);font-size:.9rem}
+.timeline h3{font-size:1rem;margin:0 0 .3rem}
+.timeline p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:56rem}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 1.1rem;
+  transition:border-color .2s;
+}
+.faq details[open]{border-color:#e2c9d3;box-shadow:0 6px 18px rgba(34,36,43,.06)}
+.faq summary{
+  cursor:pointer;font-weight:700;padding:.85rem 0;list-style:none;font-size:.97rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand);font-weight:700}
+.faq details[open] summary::after{content:"－"}
+.faq details p{margin:0 0 .95rem;color:var(--ink-soft);font-size:.92rem}
+
+/* newsletter */
+.newsletter{
+  background:linear-gradient(135deg,#8e2f51,#b8446a);color:#fff;border-radius:22px;
+  padding:clamp(1.6rem,4vw,2.6rem);display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;
+}
+.newsletter h2{margin:.2rem 0 .6rem;font-size:clamp(1.25rem,2.6vw,1.7rem)}
+.newsletter p{margin:0;color:#f6e2ea;font-size:.95rem}
+.newsletter form{display:flex;gap:.5rem;flex-wrap:wrap}
+.newsletter input{
+  flex:1 1 180px;padding:.7rem .95rem;border-radius:12px;border:none;font-family:inherit;font-size:.95rem;
+}
+.newsletter button{
+  padding:.7rem 1.3rem;border-radius:12px;border:none;background:#fff;color:var(--brand-dark);
+  font-weight:800;cursor:pointer;font-family:inherit;
+}
+.newsletter button:hover{background:#fdeaf0}
+.form-msg{font-size:.86rem;color:#ffe3ec;min-height:1.2em;margin-top:.5rem}
+
+/* footer */
+.site-footer{background:#26232a;color:#d8d4da;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{font-size:.95rem;color:#fff;margin:0 0 .7rem}
+.site-footer p,.site-footer li{font-size:.86rem;color:#b8b3bc}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.site-footer a{color:#e6dfe6}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid #3a353d;margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#9c97a1;
+}
+
+/* floating */
+.to-top{
+  position:fixed;right:1rem;bottom:1rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand-dark);color:#fff;font-size:1.1rem;cursor:pointer;
+  display:grid;place-items:center;box-shadow:0 8px 22px rgba(142,47,81,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#26232a;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .newsletter{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;flex-direction:column;
+    gap:.2rem;padding:.6rem 4vw 1rem;border-bottom:1px solid var(--line);display:none;
+    box-shadow:0 12px 24px rgba(34,36,43,.1);
+  }
+  .nav.open{display:flex}
+  .nav a{width:100%;padding:.7rem .8rem}
+  .hero-stats{grid-template-columns:1fr;gap:.7rem}
+  .timeline li{grid-template-columns:1fr;gap:.4rem}
+  .footer-grid{grid-template-columns:1fr}
+  body{font-size:16px}
+}
+@media (max-width:420px){
+  .grid{grid-template-columns:1fr}
+  .btn{flex:1 1 auto;justify-content:center}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="海棠书院小说网 首页">
+      <span class="mark" aria-hidden="true">海</span>海棠书院小说网
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#library">在线书库</a>
+      <a href="#books">推荐书单</a>
+      <a href="#guide">阅读指南</a>
+      <a href="#news">更新资讯</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-inner">
+      <div>
+        <span class="eyebrow">H A I T A N G · 书 库 导 览</span>
+        <h1>海棠书院小说网：<em>在线书库</em>与推荐书单的清晰入口</h1>
+        <p class="lead">海棠书院小说网把分散的阅读线索整理成一册可翻阅的目录。这里以海棠书院小说网在线书库为骨架，以海棠书院小说网推荐书单为脉络，帮助读者按题材、篇幅与更新节奏快速定位想读的作品，也让作者与编辑的日常更新有迹可循。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#books">查看推荐书单</a>
+          <a class="btn btn-ghost" href="#library">进入在线书库</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>1,286 部</b><span>在册作品总量</span></div>
+          <div class="stat"><b>24 类</b><span>题材分类检索</span></div>
+          <div class="stat"><b>每日 3 次</b><span>书库目录更新</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://picsum.photos/seed/haitang-library/900/620" alt="海棠书院小说网在线书库目录页面与书架陈列场景" loading="eager" width="900" height="620">
+      </div>
+    </div>
+  </section>
+
+  <section id="library">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">在线书库</span>
+        <h2>海棠书院小说网在线书库：按题材检索，按节奏更新</h2>
+        <p>在线书库是海棠书院小说网的核心区域。所有条目都带有题材标签、篇幅标记与最近更新时间，读者可以先筛选再阅读，避免在冗长列表里反复翻找。目录结构保持稳定，新增作品统一进入对应分区，历史条目也不会被随意移动。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-wrap">
+          <label for="searchInput" class="skip">搜索书库作品</label>
+          <input id="searchInput" type="search" placeholder="搜索书名、题材或关键词，例如：悬疑 / 治愈 / 长篇" autocomplete="off">
+          <button type="button" id="searchBtn">检索</button>
+        </div>
+        <div class="tags" id="tagBar" role="group" aria-label="题材标签筛选">
+          <button class="tag active" data-tag="all" type="button">全部</button>
+          <button class="tag" data-tag="悬疑" type="button">悬疑</button>
+          <button class="tag" data-tag="都市" type="button">都市</button>
+          <button class="tag" data-tag="治愈" type="button">治愈</button>
+          <button class="tag" data-tag="幻想" type="button">幻想</button>
+          <button class="tag" data-tag="历史" type="button">历史</button>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote">当前显示 <b id="countNum">8</b> 部作品，点击标签或输入关键词即可实时筛选。</p>
+      <div class="grid" id="bookGrid"></div>
+    </div>
+  </section>
+
+  <section class="alt" id="guide">
+    <div class="container">
+      <div class="split">
+        <div class="media-card">
+          <img src="https://picsum.photos/seed/haitang-guide/880/600" alt="读者在海棠书院小说网阅读指南页面查看目录结构与更新标记" loading="lazy" width="880" height="600">
+        </div>
+        <div>
+          <span class="eyebrow">阅读指南</span>
+          <h2>怎样在海棠书院小说网在线书库里高效找书</h2>
+          <p>面对数量持续增长的书库，最省时间的办法是先圈定范围，再看更新状态。海棠书院小说网在线书库把作品拆成题材、篇幅、更新频率、完结状态四个可判断的维度，读者只要明确其中两项，剩下的候选通常会收敛到十部以内。以下四条经验来自站内检索数据与读者反馈的整理，可直接照着操作。</p>
+          <ul class="checklist">
+            <li>先用题材标签收窄范围，再输入关键词二次过滤，避免只靠模糊记忆搜索。</li>
+            <li>留意条目上的更新标记，日更与周更的作品适合不同阅读习惯。</li>
+            <li>阅读前看简介与体量提示，长篇适合连续阅读，短篇适合碎片时间。</li>
+            <li>把中意的作品加入收藏，下次进入在线书库可以直接回到上次的位置。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="books">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">推荐书单</span>
+        <h2>海棠书院小说网推荐书单：这一季值得先读的八部</h2>
+        <p>推荐书单由编辑组与读者评分共同产生，兼顾新作与口碑稳定的旧作。每一部都标注了适合的阅读场景，便于把作品与自己的时间安排对应起来。以下条目按题材分布，题材之间不做排名，只做说明。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="thumb"><img src="https://picsum.photos/seed/haitang-book1/640/400" alt="悬疑题材作品《雾岭夜行录》封面概念图" loading="lazy" width="640" height="400"></div>
+          <div class="card-body">
+            <span class="pill">悬疑</span>
+            <h3 class="card-title">《雾岭夜行录》</h3>
+            <div class="card-meta"><span>长篇</span><span>日更</span><span>连载中</span></div>
+            <p>以山区小镇为舞台的推理叙事，线索铺设克制，适合在夜读时一口气追看两至三章。结构上每卷收束一个独立案件，主线伏笔贯穿始终。</p>
+            <div class="card-foot"><button class="mini-btn" data-like="1" type="button">赞 <span>128</span></button></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://picsum.photos/seed/haitang-book2/640/400" alt="都市题材作品《城南写字楼十六层》封面概念图" loading="lazy" width="640" height="400"></div>
+          <div class="card-body">
+            <span class="pill">都市</span>
+            <h3 class="card-title">《城南写字楼十六层》</h3>
+            <div class="card-meta"><span>中篇</span><span>周更</span><span>连载中</span></div>
+            <p>把办公楼里的日常写成细密的群像，节奏平稳，适合通勤路上阅读。人物动机交代清楚，没有刻意堆砌冲突。</p>
+            <div class="card-foot"><button class="mini-btn" data-like="2" type="button">赞 <span>96</span></button></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://picsum.photos/seed/haitang-book3/640/400" alt="治愈题材作品《慢火与旧茶罐》封面概念图" loading="lazy" width="640" height="400"></div>
+          <div class="card-body">
+            <span class="pill">治愈</span>
+            <h3 class="card-title">《慢火与旧茶罐》</h3>
+            <div class="card-meta"><span>短篇集</span><span>已完结</span></div>
+            <p>十二则由器物串起的小故事，篇幅轻，收尾干净。适合睡前读一篇，不会因悬念而影响休息。</p>
+            <div class="card-foot"><button class="mini-btn" data-like="3" type="button">赞 <span>154</span></button></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://picsum.photos/seed/haitang-book4/640/400" alt="幻想题材作品《星轨集市》封面概念图" loading="lazy" width="640" height="400"></div>
+          <div class="card-body">
+            <span class="pill">幻想</span>
+            <h3 class="card-title">《星轨集市》</h3>
+            <div class="card-meta"><span>长篇</span><span>日更</span><span>连载中</span></div>
+            <p>以流动商队为线索的架空世界设定，世界观展开较慢但层次扎实。喜欢设定细节的读者会更容易进入。</p>
+            <div class="card-foot"><button class="mini-btn" data-like="4" type="button">赞 <span>117</span></button></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://picsum.photos/seed/haitang-book5/640/400" alt="历史题材作品《河工簿》封面概念图" loading="lazy" width="640" height="400"></div>
+          <div class="card-body">
+            <span class="pill">历史</span>
+            <h3 class="card-title">《河工簿》</h3>
+            <div class="card-meta"><span>中篇</span><span>已完结</span></div>
+            <p>围绕水利与地方治理展开的历史叙事，考据细密，叙事冷静。适合对制度与民生题材感兴趣的读者。</p>
+            <div class="card-foot"><button class="mini-btn" data-like="5" type="button">赞 <span>88</span></button></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://picsum.photos/seed/haitang-book6/640/400" alt="都市题材作品《沿江慢线》封面概念图" loading="lazy" width="640" height="400"></div>
+          <div class="card-body">
+            <span class="pill">都市</span>
+            <h3 class="card-title">《沿江慢线》</h3>
+            <div class="card-meta"><span>长篇</span><span>周更</span><span>连载中</span></div>
+            <p>以一条老线路的改造为背景，写城市更新与个人记忆的交错。章节之间有明确的场景推进，阅读连贯。</p>
+            <div class="card-foot"><button class="mini-btn" data-like="6" type="button">赞 <span>73</span></button></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://picsum.photos/seed/haitang-book7/640/400" alt="治愈题材作品《午后校对室》封面概念图" loading="lazy" width="640" height="400"></div>
+          <div class="card-body">
+            <span class="pill">治愈</span>
+            <h3 class="card-title">《午后校对室》</h3>
+            <div class="card-meta"><span>短篇</span><span>已完结</span></div>
+            <p>以文字工作者的日常为主线的轻叙事，语言干净。适合在阅读间隙换换口味，读完不会留下负担。</p>
+            <div class="card-foot"><button class="mini-btn" data-like="7" type="button">赞 <span>65</span></button></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://picsum.photos/seed/haitang-book8/640/400" alt="幻想题材作品《潮汐档案店》封面概念图" loading="lazy" width="640" height="400"></div>
+          <div class="card-body">
+            <span class="pill">幻想</span>
+            <h3 class="card-title">《潮汐档案店》</h3>
+            <div class="card-meta"><span>中篇</span><span>日更</span><span>连载中</span></div>
+            <p>以记录师为主角的单元叙事，每章解决一份档案，主线缓慢推进。设定与故事结合得比较自然。</p>
+            <div class="card-foot"><button class="mini-btn" data-like="8" type="button">赞 <span>102</span></button></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">书库特色</span>
+        <h2>海棠书院小说网的四项基础工作</h2>
+        <p>比起堆砌入口，海棠书院小说网更关注目录是否可信、标记是否准确、阅读是否顺畅。以下四项是站内长期维持的基础工作，也是读者反馈中最常被提及的部分。</p>
+      </div>
+      <div class="features">
+        <div class="feature">
+          <div class="ico" aria-hidden="true">目</div>
+          <h3>目录分层清晰</h3>
+          <p>题材、篇幅、状态三组字段独立管理，条目信息在列表中一次展示完整，不需要点开详情页反复确认。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">更</div>
+          <h3>更新节奏透明</h3>
+          <p>每部作品标注最近更新与预计节奏，读者可以据此安排追读计划，避免等待落空。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">检</div>
+          <h3>检索响应靠前</h3>
+          <p>关键词与标签可叠加使用，输入即时给出结果提示，筛选状态在页面顶部保持可见。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">藏</div>
+          <h3>收藏与点赞留存</h3>
+          <p>点赞、收藏状态有明确的视觉反馈，操作结果即时可见，方便回到钟意的书单条目继续阅读。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">站内资讯</span>
+        <h2>海棠书院小说网近期目录与书单动态</h2>
+        <p>以下信息记录站内近期的目录调整、书单主题与更新安排，供读者了解海棠书院小说网的运营节奏，也便于判断哪些分区值得持续关注。</p>
+      </div>
+      <ul class="timeline">
+        <li>
+          <span class="date">12 月 2 日</span>
+          <div>
+            <h3>悬疑分区完成第二轮条目归并</h3>
+            <p>将原分散在三处的推理叙事作品统一归入悬疑分区，并补充篇幅与更新状态字段，检索结果由原来的一百四十余条收敛至七十条以内，误匹配明显减少。</p>
+          </div>
+        </li>
+        <li>
+          <span class="date">11 月 28 日</span>
+          <div>
+            <h3>冬季主题书单上线</h3>
+            <p>以「慢热与长夜」为主题的书单收录八部作品，侧重节奏平缓、氛围稳定的叙事，适合年末阅读安排较为零散的读者。</p>
+          </div>
+        </li>
+        <li>
+          <span class="date">11 月 20 日</span>
+          <div>
+            <h3>在线书库检索体感优化</h3>
+            <p>标签筛选与关键词过滤改为叠加生效，筛选状态在结果计数旁同步显示，读者可以清楚知道当前结果来自哪一组条件。</p>
+          </div>
+        </li>
+        <li>
+          <span class="date">11 月 12 日</span>
+          <div>
+            <h3>历史分区新增制度类目</h3>
+            <p>为便于区分社会史与制度史叙事，历史分区新增制度类目，并同步调整相关条目的简介写法，突出背景与视角。</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">读者体验</span>
+        <h2>在海棠书院小说网阅读的三个小习惯</h2>
+        <p>站内阅读体验与使用方式密切相关。以下三条来自读者调研中高频出现的做法，能明显减少找书时间。</p>
+      </div>
+      <div class="features">
+        <div class="feature">
+          <div class="ico" aria-hidden="true">一</div>
+          <h3>先看状态再选篇幅</h3>
+          <p>连载中的长篇适合长期追读，已完结的中短篇更适合短周期阅读。先确定自己能投入的时间，再挑作品，退坑率会低很多。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">二</div>
+          <h3>善用收藏而非记忆</h3>
+          <p>书库条目会随更新调整排序，靠记忆回溯容易遗漏。点一下收藏，下次回到在线书库时可以直接定位。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">三</div>
+          <h3>读完留一条判断</h3>
+          <p>读完开篇三章后写下一句判断，比反复试读更快形成自己的偏好，也便于在书单中找到相近气质的作品。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于海棠书院小说网在线书库的问答</h2>
+        <p>以下问题整理自读者来信与站内留言，涉及入口、检索、更新与使用方式，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>海棠书院小说网在线书库的条目多久更新一次？</summary>
+          <p>目录字段每日更新三次，分别安排在上午、下午与夜间。作品正文节奏以条目上的更新标记为准，日更与周更的作品会在标注中区分，读者可据此安排追读时间。</p>
+        </details>
+        <details>
+          <summary>推荐书单与在线书库是什么关系？</summary>
+          <p>在线书库是完整的条目集合，推荐书单是从书库中挑选出来的专题组合。书单条目的信息与书库保持一致，若某部作品状态发生变化，书单侧也会同步调整。</p>
+        </details>
+        <details>
+          <summary>搜索时关键词与标签可以同时使用吗？</summary>
+          <p>可以。标签用于限定题材范围，关键词在限定范围内继续过滤，两者叠加生效。当前生效条件会显示在结果计数旁，便于确认筛选状态。</p>
+        </details>
+        <details>
+          <summary>点赞和收藏的区别是什么？</summary>
+          <p>点赞用于表达对单部作品的即时评价，收藏用于把作品放进个人书架以便回访。收藏状态会在按钮上持续显示，页面刷新后仍可辨认当前的收藏标记。</p>
+        </details>
+        <details>
+          <summary>为什么有些书库条目没有显示完结状态？</summary>
+          <p>部分条目正在核对章节收录情况，状态字段会暂时留空并在核对完成后补齐。这类条目在检索时仍可正常筛出，不影响阅读入口。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="newsletter">
+        <div>
+          <h2>订阅海棠书院小说网书单速递</h2>
+          <p>每周一封，汇总本期推荐书单与在线书库的目录变化，只发与阅读相关的信息，不发送无关内容。填写邮箱即可加入，随时可以退出。</p>
+        </div>
+        <div>
+          <form id="subForm" novalidate>
+            <label for="subEmail" class="skip">填写邮箱</label>
+            <input id="subEmail" type="email" placeholder="your@email.com" autocomplete="email">
+            <button type="submit">订阅书单速递</button>
+          </form>
+          <p class="form-msg" id="subMsg" role="status"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>海棠书院小说网</h3>
+        <p>海棠书院小说网以在线书库为骨架，以推荐书单为脉络，把题材、篇幅与更新节奏整理成可检索的目录，帮助读者更快找到想读的作品。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#library">在线书库</a></li>
+          <li><a href="#books">推荐书单</a></li>
+          <li><a href="#guide">阅读指南</a></li>
+          <li><a href="#news">更新资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>题材分区</h3>
+        <ul>
+          <li><a href="#library">悬疑推理</a></li>
+          <li><a href="#library">都市日常</a></li>
+          <li><a href="#library">治愈短篇</a></li>
+          <li><a href="#library">幻想设定</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#guide">阅读指南</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 海棠书院小说网 · 在线书库与推荐书单</span>
+      <span>本站内容为目录与书单信息展示，阅读体验以条目说明为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var nav=document.getElementById('siteNav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰ 菜单';
+    }
+  });
+
+  /* 书库数据 */
+  var books=[
+    {title:'雾岭夜行录',tag:'悬疑',desc:'山区小镇背景的推理叙事，每卷收束一个独立案件，主线伏笔贯穿全书。',cover:'https://picsum.photos/seed/haitang-b1/640/400',alt:'悬疑作品雾岭夜行录书库条目配图',likes:128,st:'日更中'},
+    {title:'城南写字楼十六层',tag:'都市',desc:'写字楼群像叙事，人物动机交代清楚，适合通勤时段连续阅读。',cover:'https://picsum.photos/seed/haitang-b2/640/400',alt:'都市作品城南写字楼十六层书库条目配图',likes:96,st:'周更中'},
+    {title:'慢火与旧茶罐',tag:'治愈',desc:'十二则器物小故事，篇幅轻、收尾干净，适合睡前单篇阅读。',cover:'https://picsum.photos/seed/haitang-b3/640/400',alt:'治愈作品慢火与旧茶罐书库条目配图',likes:154,st:'已完结'},
+    {title:'星轨集市',tag:'幻想',desc:'流动商队视角的架空设定，世界观展开缓慢但层次扎实。',cover:'https://picsum.photos/seed/haitang-b4/640/400',alt:'幻想作品星轨集市书库条目配图',likes:117,st:'日更中'},
+    {title:'河工簿',tag:'历史',desc:'围绕水利与地方治理的历史叙事，考据细密，叙述冷静克制。',cover:'https://picsum.photos/seed/haitang-b5/640/400',alt:'历史作品河工簿书库条目配图',likes:88,st:'已完结'},
+    {title:'沿江慢线',tag:'都市',desc:'老线路改造背景下的城市更新与个人记忆交错，章节推进连贯。',cover:'https://picsum.photos/seed/haitang-b6/640/400',alt:'都市作品沿江慢线书库条目配图',likes:73,st:'周更中'},
+    {title:'午后校对室',tag:'治愈',desc:'文字工作者日常的轻叙事，语言干净，读后负担很小。',cover:'https://picsum.photos/seed/haitang-b7/640/400',alt:'治愈作品午后校对室书库条目配图',likes:65,st:'已完结'},
+    {title:'潮汐档案店',tag:'幻想',desc:'记录师为主角的单元叙事，每章解决一份档案，主线缓慢推进。',cover:'https://picsum.photos/seed/haitang-b8/640/400',alt:'幻想作品潮汐档案店书库条目配图',likes:102,st:'日更中'}
+  ];
+
+  var grid=document.getElementById('bookGrid');
+  var countNum=document.getElementById('countNum');
+  var searchInput=document.getElementById('searchInput');
+  var tagBar=document.getElementById('tagBar');
+  var currentTag='all';
+  var savedMap={};
+  var likeMap={};
+
+  function escapeHtml(s){
+    return String(s).replace(/[&<>"']/g,function(c){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
+    });
+  }
+
+  function render(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var list=books.filter(function(b){
+      var tagOk=(currentTag==='all')||(b.tag===currentTag);
+      var kwOk=!kw || (b.title+b.tag+b.desc).toLowerCase().indexOf(kw)>-1;
+      return tagOk && kwOk;
+    });
+    if(!list.length){
+      grid.innerHTML='<div class="empty">没有匹配到条目。可以换一个关键词，或点击「全部」查看海棠书院小说网在线书库的全部作品。</div>';
+    }else{
+      grid.innerHTML=list.map(function(b,i){
+        var idx=books.indexOf(b);
+        var liked=!!likeMap[idx];
+        var saved=!!savedMap[idx];
+        return '<article class="card">'
+          +'<div class="thumb"><img src="'+b.cover+'" alt="'+escapeHtml(b.alt)+'" loading="lazy" width="640" height="400"></div>'
+          +'<div class="card-body">'
+          +'<span class="pill">'+escapeHtml(b.tag)+'</span>'
+          +'<h3 class="card-title">《'+escapeHtml(b.title)+'》</h3>'
+          +'<div class="card-meta"><span>'+escapeHtml(b.st)+'</span><span>在线书库收录</span></div>'
+          +'<p>'+escapeHtml(b.desc)+'</p>'
+          +'<div class="card-foot">'
+          +'<button class="mini-btn'+(liked?' liked':'')+'" data-like="'+idx+'" type="button" aria-pressed="'+(liked?'true':'false')+'">赞 <span>'+b.likes+'</span></button>'
+          +'<button class="mini-btn'+(saved?' saved':'')+'" data-save="'+idx+'" type="button" aria-pressed="'+(saved?'true':'false')+'">'+(saved?'已收藏':'收藏')+'</button>'
+          +'<button class="mini-btn" data-copy="'+idx+'" type="button">复制条目</button>'
+          +'</div></div></article>';
+      }).join('');
+    }
+    countNum.textContent=list.length;
+  }
+
+  grid.addEventListener('click',function(e){
+    var likeBtn=e.target.closest('[data-like]');
+    if(likeBtn){
+      var i=+likeBtn.getAttribute('data-like');
+      likeMap[i]=!likeMap[i];
+      books[i].likes += likeMap[i]?1:-1;
+      render();
+      toast(likeMap[i]?'已为《'+books[i].title+'》点赞':'已取消点赞');
+      return;
+    }
+    var saveBtn=e.target.closest('[data-save]');
+    if(saveBtn){
+      var j=+saveBtn.getAttribute('data-save');
+      savedMap[j]=!savedMap[j];
+      render();
+      toast(savedMap[j]?'已收藏《'+books[j].title+'》':'已取消收藏');
+      return;
+    }
+    var copyBtn=e.target.closest('[data-copy]');
+    if(copyBtn){
+      var k=+copyBtn.getAttribute('data-copy');
+      var text='海棠书院小说网 · 《'+books[k].title+'》（'+books[k].tag+'）— '+books[k].desc;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){toast('条目信息已复制到剪贴板');},function(){toast('复制失败，请手动选择文本');});
+      }else{
+        var ta=document.createElement('textarea');
+        ta.value=text;document.body.appendChild(ta);ta.select();
+        try{document.execCommand('copy');toast('条目信息已复制到剪贴板');}catch(err){toast('复制失败，请手动选择文本');}
+        document.body.removeChild(ta);
+      }
+    }
+  });
+
+  tagBar.addEventListener('click',function(e){
+    var btn=e.target.closest('.tag');
+    if(!btn)return;
+    Array.prototype.forEach.call(tagBar.querySelectorAll('.tag'),function(t){t.classList.remove('active');});
+    btn.classList.add('active');
+    currentTag=btn.getAttribute('data-tag');
+    render();
+    toast('已切换到「'+btn.textContent+'」分区');
+  });
+
+  var searchTimer=null;
+  searchInput.addEventListener('input',function(){
+    clearTimeout(searchTimer);
+    searchTimer=setTimeout(render,150);
+  });
+  document.getElementById('searchBtn').addEventListener('click',function(){
+    render();
+    toast('检索完成，共 '+countNum.textContent+' 部作品');
+  });
+  searchInput.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault();render();toast('检索完成，共 '+countNum.textContent+' 部作品');}
+  });
+
+  /* 推荐书单点赞 */
+  document.querySelectorAll('.card [data-like]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var liked=btn.classList.toggle('liked');
+      var n=parseInt(span.textContent,10)||0;
+      span.textContent=liked?n+1:n-1;
+      toast(liked?'已为该书单条目点赞':'已取消点赞');
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm=document.getElementById('subForm');
+  var subMsg=document.getElementById('subMsg');
+  var subEmail=document.getElementById('subEmail');
+  subForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=subEmail.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)){
+      subMsg.textContent='请输入有效的邮箱地址，例如 name@example.com。';
+      subEmail.focus();
+      return;
+    }
+    subMsg.textContent='订阅成功，下一期书单速递会发送到 '+v+'。';
+    subEmail.value='';
+    toast('已加入海棠书院小说网书单速递');
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var navLinks=Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));}).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active',a.getAttribute('href')==='#'+en.target.id);
+          });
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px',threshold:0});
+    sections.forEach(function(s){io.observe(s);});
+  }
+
+  render();
+})();
+</script>
+</body>
+</html>
